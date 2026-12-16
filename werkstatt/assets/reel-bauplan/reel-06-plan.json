@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "chapter": "06",
+  "chapter_title": "Der vergessene Souverän",
+  "song_title": "Verantwortung beginnt bei uns",
+  "source_audio": "Verantwortung beginnt bei uns.m4a",
+  "audio_duration_seconds": 68.72,
+  "output_duration_seconds": 68.733,
+  "source_timestamps": "embedded mov_text track, cue starts in seconds",
+  "fps": 25,
+  "width": 1080,
+  "height": 1920,
+  "reference": "freigegebenes Kapitel-Reel 05",
+  "approved_on": "2026-12-16",
+  "approval_status": "Fertiges Reel 06 zur Aufnahme in die Werkstatt freigegeben",
+  "approved_video_sha256": "864e6808e129e58865bd00706c1ef38e32e8126df46b21dab7ee3ab56ca407ee",
+  "scenes": [
+    {
+      "start": 0.0,
+      "motif": "06",
+      "lines": []
+    },
+    {
+      "start": 6.515,
+      "motif": "06",
+      "lines": [
+        "Wir bauten Paläste",
+        "aus Marmor und Stein,"
+      ]
+    },
+    {
+      "start": 10.461,
+      "motif": "06",
+      "lines": [
+        "doch kein Mensch soll Herr",
+        "über alle sein."
+      ]
+    },
+    {
+      "start": 14.285,
+      "motif": "23",
+      "lines": [
+        "Wir gaben den Ämtern",
+        "Verantwortung und Pflicht,"
+      ]
+    },
+    {
+      "start": 18.626,
+      "motif": "07",
+      "lines": [
+        "doch unsere eigene",
+        "vergessen wir nicht."
+      ]
+    },
+    {
+      "start": 23.801,
+      "motif": "09",
+      "lines": [
+        "Nicht Titel und Ämter",
+        "verleihen dir Wert,"
+      ]
+    },
+    {
+      "start": 27.739,
+      "motif": "04",
+      "lines": [
+        "die Würde des Menschen",
+        "bleibt unversehrt."
+      ]
+    },
+    {
+      "start": 31.48,
+      "motif": "02",
+      "lines": [
+        "Wer Freiheit bewahren will,",
+        "lernt zu verstehn,"
+      ]
+    },
+    {
+      "start": 35.368,
+      "motif": "27",
+      "lines": [
+        "und für das Gemeinsame",
+        "einzustehn."
+      ]
+    },
+    {
+      "start": 41.086,
+      "motif": "28",
+      "lines": [
+        "Erinnere dich,",
+        "wer du bist,"
+      ]
+    },
+    {
+      "start": 44.868,
+      "motif": "04",
+      "lines": [
+        "damit du deine Würde",
+        "nie vergisst."
+      ]
+    },
+    {
+      "start": 48.677,
+      "motif": "27",
+      "lines": [
+        "Gemeinsam gestalten,",
+        "mit Herz und Verstand,"
+      ]
+    },
+    {
+      "start": 52.433,
+      "motif": "21",
+      "lines": [
+        "die Zukunft der Menschen,",
+        "Hand in Hand."
+      ]
+    },
+    {
+      "start": 61.112,
+      "motif": "29",
+      "lines": [
+        "Verantwortung beginnt bei uns selbst."
+      ]
+    }
+  ]
+}
