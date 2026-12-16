@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "chapter": "07",
+  "chapter_title": "Die Entstehung von Herrschaft, Staaten und Gesetzen",
+  "song_title": "Auch du schreibst Geschichte",
+  "source_audio": "Auch du schreibst Geschichte.m4a",
+  "audio_duration_seconds": 63.2,
+  "source_timestamps": "embedded mov_text track, cue starts in seconds",
+  "fps": 25,
+  "width": 1080,
+  "height": 1920,
+  "reference": "freigegebener Reel-Bauplan 05/06",
+  "approval_status": "Fertiges Reel 07 durch den Autor zur Aufnahme in die Werkstatt freigegeben",
+  "scenes": [
+    {
+      "start": 0.0,
+      "motif": "07",
+      "lines": []
+    },
+    {
+      "start": 7.769,
+      "motif": "06",
+      "lines": [
+        "Von Königen erzählen",
+        "die Bücher der Zeit,"
+      ]
+    },
+    {
+      "start": 11.354,
+      "motif": "07",
+      "lines": [
+        "von Reichen und Schlössern,",
+        "von Macht und Streit."
+      ]
+    },
+    {
+      "start": 14.932,
+      "motif": "07",
+      "lines": [
+        "Doch Hände, die säten",
+        "und bauten das Land,"
+      ]
+    },
+    {
+      "start": 18.452,
+      "motif": "13",
+      "lines": [
+        "sind selten mit Namen",
+        "der Nachwelt bekannt."
+      ]
+    },
+    {
+      "start": 22.007,
+      "motif": "07",
+      "lines": [
+        "Sie schufen die Wege,",
+        "die Häuser, das Brot,"
+      ]
+    },
+    {
+      "start": 25.524,
+      "motif": "27",
+      "lines": [
+        "sie standen zusammen",
+        "in Zeiten der Not."
+      ]
+    },
+    {
+      "start": 29.128,
+      "motif": "03",
+      "lines": [
+        "Aus vielen Geschichten",
+        "entstand unsre Welt,"
+      ]
+    },
+    {
+      "start": 32.692,
+      "motif": "13",
+      "lines": [
+        "in der auch der Beitrag",
+        "des Einzelnen zählt."
+      ]
+    },
+    {
+      "start": 37.669,
+      "motif": "27",
+      "lines": [
+        "Wir alle schreiben",
+        "Geschichte,"
+      ]
+    },
+    {
+      "start": 41.14,
+      "motif": "28",
+      "lines": [
+        "mit Herz, mit Mut",
+        "und Verstand."
+      ]
+    },
+    {
+      "start": 44.642,
+      "motif": "21",
+      "lines": [
+        "Was morgen aus",
+        "dieser Welt wird,"
+      ]
+    },
+    {
+      "start": 48.161,
+      "motif": "28",
+      "lines": [
+        "liegt auch in unserer Hand."
+      ]
+    },
+    {
+      "start": 52.94,
+      "motif": "29",
+      "lines": [
+        "Auch du schreibst Geschichte."
+      ]
+    }
+  ],
+  "output_duration_seconds": 63.213,
+  "video_bytes": 9001576,
+  "quality_checks": {
+    "video_frames": 1580,
+    "all_transitions_verified": true,
+    "audio_full_decode_verified": true,
+    "source_lyrics_exact": true
+  },
+  "approved_on": "2026-12-16",
+  "approved_video_sha256": "c00abd809810c9a31b8fb9fa86ad440dbf6c5bdf612ac86a71de997561353614"
+}
