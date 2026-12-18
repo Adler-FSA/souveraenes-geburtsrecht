@@ -59,7 +59,8 @@ def main():
     total=round(duration*FPS)
     if not starts or starts[0]!=0 or any(b<=a for a,b in zip(starts,starts[1:]+[total])):
         raise ValueError('Cue times must be increasing from 0 to the end of the song.')
-    if scenes[-1]['motif']!='29' or any(s['motif']=='29' for s in scenes[:-1]):
+    first_close=next((i for i,s in enumerate(scenes) if s['motif']=='29'),len(scenes))
+    if first_close==len(scenes) or any(s['motif']!='29' for s in scenes[first_close:]):
         raise ValueError('Use the approved cover/QR closing card as the last scene.')
     f35=ImageFont.truetype(str(args.font),35)
     f45=ImageFont.truetype(str(args.font),45)
@@ -79,7 +80,7 @@ def main():
                     raise ValueError('Use one or two centered lines for the closing message.')
                 im=end.copy()
                 for j,line in enumerate(lines):
-                    centered(im,line,(155 if len(lines)==1 else 127)+j*52,f48,GOLD)
+                    centered(im,line,(155 if len(lines)==1 and s.get('closing_layout')!='two_lines' else 127)+j*52,f48,GOLD)
             else:
                 if not (motif.isdecimal() and len(motif)==2 and 1<=int(motif)<=28):
                     raise ValueError(f'Invalid chapter motif: {motif}')

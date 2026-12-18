@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "chapter": "10",
+  "chapter_title": "Völkerrecht: Zwischen Souveränität und Verpflichtung",
+  "song_title": "Viele Wege, eine Zukunft",
+  "source_audio": "Eine Menschheit, viele Wege.m4a",
+  "audio_duration_seconds": 76.8,
+  "source_timestamps": "embedded mov_text track: exact cue starts, rounded to nearest 25fps video frame; last subtitle ends after audio; output duration based on entire audio stream, not subtitle end. Closing message appears cumulatively on the existing cover card at the two actual lyric cue starts.",
+  "fps": 25,
+  "width": 1080,
+  "height": 1920,
+  "reference": "freigegebener Reel-Bauplan 05–09; original motifs from workshop; exact 14 line cues; two consecutive closing-card states, same approved layout",
+  "approval_status": "Am 18.12.2026 durch den Autor freigegeben – Einbau in Werkstatt und Buchreise",
+  "scenes": [
+    {
+      "start": 0,
+      "motif": "10",
+      "lines": []
+    },
+    {
+      "start": 10.192,
+      "motif": "10",
+      "lines": [
+        "Wir sprechen in vielen Sprachen",
+        "der Welt,"
+      ]
+    },
+    {
+      "start": 14.91,
+      "motif": "04",
+      "lines": [
+        "doch wünschen uns Frieden,",
+        "der dauerhaft hält."
+      ]
+    },
+    {
+      "start": 19.474,
+      "motif": "07",
+      "lines": [
+        "Wir tragen Geschichten",
+        "aus jedem Land,"
+      ]
+    },
+    {
+      "start": 24.162,
+      "motif": "10",
+      "lines": [
+        "und reichen einander über",
+        "Grenzen die Hand."
+      ]
+    },
+    {
+      "start": 29.046,
+      "motif": "10",
+      "lines": [
+        "Wer Verträge schließt,",
+        "soll auch dazu stehn,"
+      ]
+    },
+    {
+      "start": 33.442,
+      "motif": "27",
+      "lines": [
+        "und lernen, die Welt mit",
+        "andern Augen zu sehn."
+      ]
+    },
+    {
+      "start": 38.024,
+      "motif": "02",
+      "lines": [
+        "Die Freiheit des andern",
+        "zu achten ist Pflicht,"
+      ]
+    },
+    {
+      "start": 43.275,
+      "motif": "28",
+      "lines": [
+        "doch unsere eigene",
+        "verlieren wir nicht."
+      ]
+    },
+    {
+      "start": 48.104,
+      "motif": "10",
+      "lines": [
+        "Viele Länder, doch",
+        "nur eine Welt,"
+      ]
+    },
+    {
+      "start": 52.553,
+      "motif": "04",
+      "lines": [
+        "in der die Würde",
+        "jedes Menschen zählt."
+      ]
+    },
+    {
+      "start": 56.536,
+      "motif": "27",
+      "lines": [
+        "Wir müssen nicht gleich sein,",
+        "um uns zu verstehn,"
+      ]
+    },
+    {
+      "start": 61.213,
+      "motif": "21",
+      "lines": [
+        "und können gemeinsam",
+        "in Frieden weitergehn."
+      ]
+    },
+    {
+      "start": 66.754,
+      "motif": "29",
+      "lines": [
+        "Eine Menschheit. Viele Wege."
+      ],
+      "closing_layout": "two_lines",
+      "source_lyric": "Eine Menschheit. Viele Wege."
+    },
+    {
+      "start": 71.081,
+      "motif": "29",
+      "lines": [
+        "Eine Menschheit. Viele Wege.",
+        "Eine gemeinsame Zukunft."
+      ],
+      "closing_layout": "two_lines",
+      "source_lyric": "Eine gemeinsame Zukunft."
+    }
+  ],
+  "output_duration_seconds": 76.813,
+  "review_video_sha256": "1e02b2320b275b3c47feb0ab9fd80c6293fa0e8b5ca1d2714307ff8f8f9772c8",
+  "video_bytes": 9110368,
+  "quality_checks": {
+    "video_frames": 1920,
+    "all_transitions_verified": true,
+    "audio_full_decode_verified": true,
+    "audio_full_comparison_correlation": 0.999204,
+    "source_lyrics_exact": true,
+    "closing_card_seconds": 10.046
+  },
+  "approval_date": "2026-12-18",
+  "render_recipe": "render-reel.py (freigegebene gemeinsame Vorlage; zwei aufeinanderfolgende Coverzustände mit gleichbleibendem Layout)"
+}
