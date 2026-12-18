@@ -2,12 +2,14 @@
   "title": "Die musikalische Buchreise",
   "approval": {
     "date": "2026-12-18",
-    "scope": "Author approved the transition style on 18 Dec 2026 after the successful 7-chapter playback test and authorized integration of the unchanged Reel 08 on 18 Dec 2026. The 10-track mix is available for listening review; the first seven transitions are retained, and two new transitions are individually timed.",
+    "scope": "Author approved the transition style on 18 Dec 2026 after the successful 7-chapter playback test, authorized integration of the unchanged Reel 08, and explicitly approved the completed 10-track mix on 18 Dec 2026. The first seven transitions are retained; the two new 1.50 s transitions are approved for this version.",
     "target_tracks": 30,
     "current_tracks": 10,
     "chapter_tracks": 8,
     "remaining_chapters": 20,
-    "landingpage": "unchanged; publish highlight only after all 30 available and final approval"
+    "landingpage": "unchanged; publish highlight only after all 30 available and final approval",
+    "mix_review_status": "approved_by_author",
+    "mix_approval_date": "2026-12-18"
   },
   "render": {
     "width": 720,
@@ -116,7 +118,7 @@
     {
       "title": "Buchtrailer · Souveränität beginnt mit Wissen.",
       "path": "reels/souveraenitaet-beginnt-mit-wissen.mp4",
-      "duration_seconds": 72.0,
+      "duration_seconds": 72,
       "start_seconds": 519.5,
       "measured_lufs": -16.09,
       "gain_db": 0.79,
@@ -178,7 +180,7 @@
       "to_track": "08 · Deine Geschichte beginnt",
       "duration_seconds": 1.5,
       "mix_start_seconds": 454.45833333333337,
-      "approval": "new_transition_for_listening_review",
+      "approval": "approved_by_author_2026-12-18",
       "timing_basis": "Reel 07 last lyric cue ends at 61.728 s; fade starts at 61.750 s. Reel 08 vocals start at 8.509 s. Decaying instrumental tail and instrumental intro."
     },
     {
@@ -186,7 +188,7 @@
       "to_track": "Buchtrailer · Souveränität beginnt mit Wissen.",
       "duration_seconds": 1.5,
       "mix_start_seconds": 519.5,
-      "approval": "new_transition_for_listening_review",
+      "approval": "approved_by_author_2026-12-18",
       "timing_basis": "Reel 08 last lyric cue ends at 63.079 s; fade starts at 65.042 s, during instrumental decay. Closing trailer enters quietly, fuller instrumental from 1.25 s."
     }
   ],
