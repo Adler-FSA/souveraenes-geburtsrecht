@@ -75,9 +75,11 @@ def main():
         for i,s in enumerate(scenes):
             motif=s['motif']; lines=s['lines']
             if motif=='29':
-                if len(lines)!=1:
-                    raise ValueError('The closing line must be a single line.')
-                im=end.copy(); centered(im,lines[0],155,f48,GOLD)
+                if len(lines) not in (1,2):
+                    raise ValueError('Use one or two centered lines for the closing message.')
+                im=end.copy()
+                for j,line in enumerate(lines):
+                    centered(im,line,(155 if len(lines)==1 else 127)+j*52,f48,GOLD)
             else:
                 if not (motif.isdecimal() and len(motif)==2 and 1<=int(motif)<=28):
                     raise ValueError(f'Invalid chapter motif: {motif}')

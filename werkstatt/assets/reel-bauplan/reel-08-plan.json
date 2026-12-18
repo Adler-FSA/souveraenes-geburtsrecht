@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "chapter": "08",
+  "chapter_title": "Die Geburt und ihre rechtliche Bedeutung",
+  "song_title": "Deine Geschichte beginnt",
+  "source_audio": "Deine Geschichte beginnt heute.m4a",
+  "audio_duration_seconds": 66.52,
+  "source_timestamps": "embedded mov_text track, cue starts in seconds; closing card at last cue end; rounded to nearest 25fps frame",
+  "fps": 25,
+  "width": 1080,
+  "height": 1920,
+  "reference": "freigegebener Reel-Bauplan 05–07 plus freigegebene Motivauswahl Reel 08",
+  "approval_status": "Am 18.12.2026 durch den Autor freigegeben – Einbau in die Werkstatt und Buchreise",
+  "scenes": [
+    {
+      "start": 0.0,
+      "motif": "08",
+      "lines": []
+    },
+    {
+      "start": 8.509,
+      "motif": "01",
+      "lines": [
+        "Du liegst vor uns,",
+        "so klein und rein,"
+      ]
+    },
+    {
+      "start": 11.98,
+      "motif": "01",
+      "lines": [
+        "dein Leben wird",
+        "dein eignes sein."
+      ]
+    },
+    {
+      "start": 15.458,
+      "motif": "08",
+      "lines": [
+        "Noch ist kein Wort",
+        "ins Buch geschrieben,"
+      ]
+    },
+    {
+      "start": 18.95,
+      "motif": "08",
+      "lines": [
+        "wir werden dich",
+        "begleiten und lieben."
+      ]
+    },
+    {
+      "start": 24.551,
+      "motif": "05",
+      "lines": [
+        "Wir zeigen dir,",
+        "was Rechte bedeuten,"
+      ]
+    },
+    {
+      "start": 27.448,
+      "motif": "27",
+      "lines": [
+        "und Verantwortung",
+        "gegenüber anderen Leuten."
+      ]
+    },
+    {
+      "start": 31.052,
+      "motif": "02",
+      "lines": [
+        "Nicht blinder Gehorsam",
+        "soll dich führen,"
+      ]
+    },
+    {
+      "start": 34.985,
+      "motif": "02",
+      "lines": [
+        "du sollst den Wert",
+        "der Freiheit spüren."
+      ]
+    },
+    {
+      "start": 38.207,
+      "motif": "08",
+      "lines": [
+        "Deine Geschichte",
+        "beginnt heute hier,"
+      ]
+    },
+    {
+      "start": 41.439,
+      "motif": "08",
+      "lines": [
+        "dein Leben gehört",
+        "von Geburt an dir."
+      ]
+    },
+    {
+      "start": 44.926,
+      "motif": "04",
+      "lines": [
+        "Mit Wissen, Vertrauen",
+        "und Menschlichkeit,"
+      ]
+    },
+    {
+      "start": 48.63,
+      "motif": "28",
+      "lines": [
+        "geh deinen Weg",
+        "in Selbstbestimmtheit."
+      ]
+    },
+    {
+      "start": 54.303,
+      "motif": "08",
+      "lines": [
+        "Dein Leben. Deine Geschichte."
+      ]
+    },
+    {
+      "start": 63.079,
+      "motif": "29",
+      "lines": [
+        "Was wir heute erkennen,",
+        "können wir morgen weitergeben."
+      ]
+    }
+  ],
+  "output_duration_seconds": 66.533,
+  "review_video_sha256": "b80c2bb534a25cdc6b6a21912191b61ee1ecf6706b90dce07e61ad01db1cad7d",
+  "video_bytes": 7193786,
+  "quality_checks": {
+    "video_frames": 1663,
+    "all_transitions_verified": true,
+    "audio_full_decode_verified": true,
+    "audio_full_comparison_correlation": 0.999183,
+    "source_lyrics_exact": true,
+    "closing_card_seconds": 3.441
+  },
+  "approval_date": "2026-12-18",
+  "render_recipe": "render-reel.py (approved closing message may wrap into two gold lines)"
+}

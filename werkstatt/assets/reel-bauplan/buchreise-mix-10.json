@@ -1,0 +1,241 @@
+{
+  "title": "Die musikalische Buchreise",
+  "approval": {
+    "date": "2026-12-18",
+    "scope": "Author approved the transition style on 18 Dec 2026 after the successful 7-chapter playback test and authorized integration of the unchanged Reel 08 on 18 Dec 2026. The 10-track mix is available for listening review; the first seven transitions are retained, and two new transitions are individually timed.",
+    "target_tracks": 30,
+    "current_tracks": 10,
+    "chapter_tracks": 8,
+    "remaining_chapters": 20,
+    "landingpage": "unchanged; publish highlight only after all 30 available and final approval"
+  },
+  "render": {
+    "width": 720,
+    "height": 1280,
+    "fps": 24,
+    "video_codec": "libx264",
+    "preset": "veryfast",
+    "crf": 27,
+    "pix_fmt": "yuv420p",
+    "profile": "high",
+    "level": "4.0",
+    "audio_codec": "aac",
+    "audio_bitrate": "160k",
+    "sample_rate": 48000,
+    "channels": 2,
+    "target_lufs": -15.3,
+    "peak_limiter": 0.89,
+    "visual_transition": "fade",
+    "audio_transition": "acrossfade",
+    "curve_out": "qsin",
+    "curve_in": "qsin",
+    "timing": "durations frame-aligned; clone final video frame and pad audio silence where required; overlap only the selected ending/start passages, no cuts to the original files"
+  },
+  "tracks": [
+    {
+      "title": "Buchtrailer · Freiheit beginnt mit dir.",
+      "path": "reels/freiheit-beginnt-mit-dir.mp4",
+      "duration_seconds": 42.583333333333336,
+      "start_seconds": 0,
+      "measured_lufs": -16.13,
+      "gain_db": 0.83,
+      "sha256": "4db5503f7f48864d7946a6775e087bca41e295fa2371f1bc5f55533147b94dc5"
+    },
+    {
+      "title": "01 · Das Recht, Mensch zu sein",
+      "path": "reels/kapitel-01-das-recht-mensch-zu-sein.mp4",
+      "duration_seconds": 57.708333333333336,
+      "start_seconds": 41.833333333333336,
+      "measured_lufs": -15.35,
+      "gain_db": 0.05,
+      "sha256": "6c18d4eccfe87898c77572b510a8a87ea9f9f7a96c76533f6b1cfecfeaa3939c"
+    },
+    {
+      "title": "02 · Frei geboren – doch was bedeutet Freiheit?",
+      "path": "reels/kapitel-02-frei-geboren.mp4",
+      "duration_seconds": 60.083333333333336,
+      "start_seconds": 97.04166666666667,
+      "measured_lufs": -15.52,
+      "gain_db": 0.22,
+      "sha256": "4375ba0beb307bc1c9b9d7f3fc85a09555e798e476898c49f945064b2d6376b0"
+    },
+    {
+      "title": "03 · Das Naturrecht",
+      "path": "reels/kapitel-03-das-naturrecht.mp4",
+      "duration_seconds": 62.458333333333336,
+      "start_seconds": 154.875,
+      "measured_lufs": -14.91,
+      "gain_db": -0.39,
+      "sha256": "3362f5ff280baaf2f0296bf57fcbf830fd1d059d156a28019aefeb7f9dd79ad7"
+    },
+    {
+      "title": "04 · Menschenrechte – Das Versprechen an die Menschheit",
+      "path": "reels/kapitel-04-menschenrechte.mp4",
+      "duration_seconds": 60.083333333333336,
+      "start_seconds": 215.83333333333334,
+      "measured_lufs": -15.23,
+      "gain_db": -0.07,
+      "sha256": "f3405ed37870028b6740b1cd3a361690fa9d369eed33e576c34b13e8cc13b9dc"
+    },
+    {
+      "title": "05 · Die Zukunft beginnt mit uns",
+      "path": "reels/kapitel-05-die-zukunft-beginnt-mit-uns.mp4",
+      "duration_seconds": 52.541666666666664,
+      "start_seconds": 275.4166666666667,
+      "measured_lufs": -15.37,
+      "gain_db": 0.07,
+      "sha256": "d717f8b7dcc1bb18f5a268a8e8c0b9e4ab2a1ed4b479e5426584ea54e8ba2034"
+    },
+    {
+      "title": "06 · Verantwortung beginnt bei uns",
+      "path": "reels/kapitel-06-verantwortung-beginnt-bei-uns.mp4",
+      "duration_seconds": 68.75,
+      "start_seconds": 326.45833333333337,
+      "measured_lufs": -14.65,
+      "gain_db": -0.65,
+      "sha256": "864e6808e129e58865bd00706c1ef38e32e8126df46b21dab7ee3ab56ca407ee"
+    },
+    {
+      "title": "07 · Auch du schreibst Geschichte",
+      "path": "reels/kapitel-07-auch-du-schreibst-geschichte.mp4",
+      "duration_seconds": 63.25,
+      "start_seconds": 392.70833333333337,
+      "measured_lufs": -14.46,
+      "gain_db": -0.84,
+      "sha256": "c00abd809810c9a31b8fb9fa86ad440dbf6c5bdf612ac86a71de997561353614"
+    },
+    {
+      "title": "08 · Deine Geschichte beginnt",
+      "path": "reels/kapitel-08-deine-geschichte-beginnt.mp4",
+      "duration_seconds": 66.54166666666667,
+      "start_seconds": 454.45833333333337,
+      "measured_lufs": -14.55,
+      "gain_db": -0.75,
+      "sha256": "b80c2bb534a25cdc6b6a21912191b61ee1ecf6706b90dce07e61ad01db1cad7d"
+    },
+    {
+      "title": "Buchtrailer · Souveränität beginnt mit Wissen.",
+      "path": "reels/souveraenitaet-beginnt-mit-wissen.mp4",
+      "duration_seconds": 72.0,
+      "start_seconds": 519.5,
+      "measured_lufs": -16.09,
+      "gain_db": 0.79,
+      "sha256": "dbd18cd43fea893c3792bcc85331ac45926694f228782ca728f7cbca8c9ec4e5"
+    }
+  ],
+  "transitions": [
+    {
+      "from_track": "Buchtrailer · Freiheit beginnt mit dir.",
+      "to_track": "01 · Das Recht, Mensch zu sein",
+      "duration_seconds": 0.75,
+      "mix_start_seconds": 41.833333333333336,
+      "approval": "new_trailer_transition"
+    },
+    {
+      "from_track": "01 · Das Recht, Mensch zu sein",
+      "to_track": "02 · Frei geboren – doch was bedeutet Freiheit?",
+      "duration_seconds": 2.5,
+      "mix_start_seconds": 97.04166666666667,
+      "approval": "approved_in_7_chapter_test"
+    },
+    {
+      "from_track": "02 · Frei geboren – doch was bedeutet Freiheit?",
+      "to_track": "03 · Das Naturrecht",
+      "duration_seconds": 2.25,
+      "mix_start_seconds": 154.875,
+      "approval": "approved_in_7_chapter_test"
+    },
+    {
+      "from_track": "03 · Das Naturrecht",
+      "to_track": "04 · Menschenrechte – Das Versprechen an die Menschheit",
+      "duration_seconds": 1.5,
+      "mix_start_seconds": 215.83333333333334,
+      "approval": "approved_in_7_chapter_test"
+    },
+    {
+      "from_track": "04 · Menschenrechte – Das Versprechen an die Menschheit",
+      "to_track": "05 · Die Zukunft beginnt mit uns",
+      "duration_seconds": 0.5,
+      "mix_start_seconds": 275.4166666666667,
+      "approval": "approved_in_7_chapter_test"
+    },
+    {
+      "from_track": "05 · Die Zukunft beginnt mit uns",
+      "to_track": "06 · Verantwortung beginnt bei uns",
+      "duration_seconds": 1.5,
+      "mix_start_seconds": 326.45833333333337,
+      "approval": "approved_in_7_chapter_test"
+    },
+    {
+      "from_track": "06 · Verantwortung beginnt bei uns",
+      "to_track": "07 · Auch du schreibst Geschichte",
+      "duration_seconds": 2.5,
+      "mix_start_seconds": 392.70833333333337,
+      "approval": "approved_in_7_chapter_test"
+    },
+    {
+      "from_track": "07 · Auch du schreibst Geschichte",
+      "to_track": "08 · Deine Geschichte beginnt",
+      "duration_seconds": 1.5,
+      "mix_start_seconds": 454.45833333333337,
+      "approval": "new_transition_for_listening_review",
+      "timing_basis": "Reel 07 last lyric cue ends at 61.728 s; fade starts at 61.750 s. Reel 08 vocals start at 8.509 s. Decaying instrumental tail and instrumental intro."
+    },
+    {
+      "from_track": "08 · Deine Geschichte beginnt",
+      "to_track": "Buchtrailer · Souveränität beginnt mit Wissen.",
+      "duration_seconds": 1.5,
+      "mix_start_seconds": 519.5,
+      "approval": "new_transition_for_listening_review",
+      "timing_basis": "Reel 08 last lyric cue ends at 63.079 s; fade starts at 65.042 s, during instrumental decay. Closing trailer enters quietly, fuller instrumental from 1.25 s."
+    }
+  ],
+  "total_duration_seconds": 591.5,
+  "delivery": {
+    "master_name": "buchreise-01-08-mit-trailern.mp4",
+    "master_sha256": "6aa4d2a19c9af08c838b6f0e31e948518c85e0973870287b5f042b5ab5568913",
+    "master_bytes": 46154402,
+    "parts": [
+      {
+        "path": "reels/buchreise-mix-10/buchreise-10.part-00",
+        "bytes": 6000000,
+        "sha256": "dcdb1de55e5cf3dfad6202697a27cf5c561e8e61d967e80b51b3d4647bd68d03"
+      },
+      {
+        "path": "reels/buchreise-mix-10/buchreise-10.part-01",
+        "bytes": 6000000,
+        "sha256": "764a0bbd0173d7de7b218f77a26c3d6187ddfeb42b76991e84f880bd9adf673a"
+      },
+      {
+        "path": "reels/buchreise-mix-10/buchreise-10.part-02",
+        "bytes": 6000000,
+        "sha256": "20ca0c1ab792962c2f8c6e7893f1d80ab28099a34c2329ff021c64199f427898"
+      },
+      {
+        "path": "reels/buchreise-mix-10/buchreise-10.part-03",
+        "bytes": 6000000,
+        "sha256": "b9d47f92f29a4f82827611eebb10d72e9a90fa7c48201118ba8fa814c6c27716"
+      },
+      {
+        "path": "reels/buchreise-mix-10/buchreise-10.part-04",
+        "bytes": 6000000,
+        "sha256": "f55d2a22352d1eec3fde1540c1b84f162cfded3b52efe13ad0cb3ff04fa5d991"
+      },
+      {
+        "path": "reels/buchreise-mix-10/buchreise-10.part-05",
+        "bytes": 6000000,
+        "sha256": "a58ab4c11b7560d82c9d43c0c5d7142c2089d005067d2e521e6ea118f62fb293"
+      },
+      {
+        "path": "reels/buchreise-mix-10/buchreise-10.part-06",
+        "bytes": 6000000,
+        "sha256": "2b77892c5f5a5ac8a4d6c578dbe4332656df17835a1c747c1ae198212c0981e4"
+      },
+      {
+        "path": "reels/buchreise-mix-10/buchreise-10.part-07",
+        "bytes": 4154402,
+        "sha256": "9c6f3800b4e33e4a02b82a5bd9d13460ba25d0bf36cdf5abdf242ff939c5da4f"
+      }
+    ]
+  }
+}
