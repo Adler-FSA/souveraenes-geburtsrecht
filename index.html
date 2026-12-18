@@ -108,6 +108,23 @@
 .reader-reviews a:hover{background:#e6cb9217}
 .reader-reviews a svg{width:16px;height:16px;flex-shrink:0}
 @media(max-width:600px){.reader-reviews{margin-top:12px;width:min(100%,320px)}}
+
+/* Buch weitergeben: QR-Code und native Teilen-Funktion. */
+.book-share-trigger{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 14px;border:1px solid var(--gold-light);border-radius:3px;background:var(--gold-light);color:var(--dark);font:700 .83rem/1.3 var(--sans);cursor:pointer;white-space:nowrap}
+.top .topright{margin-left:auto}
+.book-share-dialog{width:min(440px,calc(100% - 24px));max-height:calc(100% - 24px);overflow:auto;overscroll-behavior:contain;margin:auto;padding:clamp(16px,4vw,28px);border:1px solid var(--gold);border-radius:5px;background:var(--paper);color:var(--ink);box-shadow:0 12px 50px #0005;text-align:center}
+.book-share-dialog::backdrop{background:#171816bb}
+.book-share-dialog h2{font-size:clamp(1.7rem,5vw,2.25rem);margin:8px 0 12px}
+.book-share-close{display:block;margin-left:auto;padding:8px 12px;min-height:44px;border:1px solid var(--line);border-radius:3px;background:transparent;color:var(--ink);font:650 .83rem var(--sans);cursor:pointer}
+.book-share-dialog .book-share-qr{display:block;width:min(100%,296px,43vh);height:auto;aspect-ratio:1;margin:0 auto 12px;background:#fff}
+.book-share-dialog .book-share-url{display:block;width:100%;margin:0 auto 12px;padding:8px 2px;background:transparent;border:0;text-align:center;font:600 clamp(.72rem,3vw,.9rem)/1.4 var(--sans);color:var(--muted)}
+.book-share-url:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.book-share-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.book-share-actions button{min-height:44px;padding:10px 8px;border:1px solid var(--gold);border-radius:3px;background:var(--cream);color:var(--ink);font:650 .9rem/1.3 var(--sans);cursor:pointer}
+.book-share-actions button:last-child{background:var(--dark);color:var(--gold-light);border-color:var(--dark)}
+.book-share-status{min-height:1.5em;margin:8px 0 0;font-size:.82rem;color:var(--muted)}
+.book-share-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:600px){.top .wrap{flex-wrap:wrap}.top .wordmark{min-width:0;flex:1}.top .topright{flex-shrink:0}.book-share-trigger{flex:1 0 100%}}
 </style>
 </head>
 <body id="start">
@@ -116,6 +133,7 @@
 <a class="wordmark" href="#start">Ein souveränes Geburtsrecht</a>
 <div class="topright"><a class="toplink" href="#buch" data-i18n="bookJump">Zum Buch</a>
 <div class="langs" role="group" aria-label="Sprache / Language"><button type="button" data-lang="de" lang="de" aria-pressed="true">DE</button><button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button></div></div>
+<button class="book-share-trigger" type="button" aria-haspopup="dialog" aria-controls="book-share-dialog" data-i18n="shareOpen">Buch weitergeben</button>
 </div></header>
 <main id="inhalt">
 <section class="reel-feature" id="buch-reel" aria-labelledby="book-reel-title"><div class="wrap">
@@ -177,16 +195,73 @@
 <div class="kindle-help"><p data-i18n="kindleHint">Kein Kindle-Gerät erforderlich. Kostenlose Lese-App. Kein Abo nötig.</p><a href="/kindle/" data-i18n="kindleLink">Kindle – einfach erklärt: So lesen Sie das Buch</a></div>
 </div></div></section>
 </main>
+
+<dialog class="book-share-dialog" id="book-share-dialog" aria-labelledby="book-share-title">
+<form method="dialog"><button class="book-share-close" type="submit" data-i18n="shareClose">Schließen</button></form>
+<h2 id="book-share-title" data-i18n="shareTitle">Dieses Buch weiterempfehlen</h2>
+<svg class="book-share-qr" viewBox="0 0 37 37" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges" aria-hidden="true"><rect width="37" height="37" fill="#fff"/><path fill="#000" d="M4 4h7v1h-7zM13 4h1v1h-1zM17 4h2v1h-2zM20 4h1v1h-1zM22 4h2v1h-2zM26 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h3v1h-3zM17 5h3v1h-3zM24 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM14 6h1v1h-1zM17 6h1v1h-1zM19 6h1v1h-1zM21 6h2v1h-2zM24 6h1v1h-1zM26 6h1v1h-1zM28 6h3v1h-3zM32 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM14 7h2v1h-2zM17 7h2v1h-2zM22 7h2v1h-2zM26 7h1v1h-1zM28 7h3v1h-3zM32 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM13 8h7v1h-7zM26 8h1v1h-1zM28 8h3v1h-3zM32 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM14 9h1v1h-1zM16 9h5v1h-5zM22 9h2v1h-2zM26 9h1v1h-1zM32 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h7v1h-7zM15 11h2v1h-2zM18 11h2v1h-2zM21 11h4v1h-4zM4 12h1v1h-1zM7 12h1v1h-1zM9 12h2v1h-2zM12 12h1v1h-1zM15 12h2v1h-2zM20 12h1v1h-1zM25 12h1v1h-1zM27 12h1v1h-1zM4 13h3v1h-3zM8 13h1v1h-1zM11 13h2v1h-2zM16 13h1v1h-1zM18 13h1v1h-1zM20 13h3v1h-3zM24 13h3v1h-3zM29 13h1v1h-1zM32 13h1v1h-1zM7 14h1v1h-1zM9 14h4v1h-4zM14 14h1v1h-1zM21 14h3v1h-3zM25 14h1v1h-1zM29 14h3v1h-3zM4 15h2v1h-2zM7 15h1v1h-1zM9 15h1v1h-1zM13 15h1v1h-1zM15 15h1v1h-1zM18 15h3v1h-3zM23 15h1v1h-1zM27 15h1v1h-1zM30 15h2v1h-2zM4 16h4v1h-4zM10 16h1v1h-1zM15 16h2v1h-2zM20 16h2v1h-2zM23 16h5v1h-5zM29 16h1v1h-1zM31 16h2v1h-2zM5 17h4v1h-4zM12 17h1v1h-1zM14 17h2v1h-2zM21 17h3v1h-3zM5 18h3v1h-3zM10 18h2v1h-2zM15 18h1v1h-1zM20 18h2v1h-2zM24 18h1v1h-1zM26 18h1v1h-1zM28 18h5v1h-5zM4 19h2v1h-2zM8 19h1v1h-1zM11 19h3v1h-3zM15 19h1v1h-1zM17 19h2v1h-2zM20 19h2v1h-2zM25 19h2v1h-2zM29 19h1v1h-1zM31 19h1v1h-1zM8 20h3v1h-3zM12 20h1v1h-1zM14 20h1v1h-1zM17 20h3v1h-3zM21 20h1v1h-1zM23 20h1v1h-1zM25 20h1v1h-1zM27 20h1v1h-1zM31 20h1v1h-1zM6 21h4v1h-4zM11 21h5v1h-5zM22 21h1v1h-1zM25 21h3v1h-3zM29 21h1v1h-1zM32 21h1v1h-1zM4 22h1v1h-1zM6 22h2v1h-2zM9 22h7v1h-7zM17 22h1v1h-1zM20 22h3v1h-3zM26 22h2v1h-2zM31 22h2v1h-2zM6 23h4v1h-4zM12 23h1v1h-1zM14 23h1v1h-1zM16 23h2v1h-2zM19 23h1v1h-1zM21 23h2v1h-2zM24 23h1v1h-1zM26 23h1v1h-1zM28 23h1v1h-1zM31 23h2v1h-2zM4 24h1v1h-1zM6 24h1v1h-1zM9 24h2v1h-2zM12 24h3v1h-3zM18 24h1v1h-1zM24 24h5v1h-5zM30 24h1v1h-1zM12 25h6v1h-6zM20 25h5v1h-5zM28 25h1v1h-1zM30 25h3v1h-3zM4 26h7v1h-7zM14 26h5v1h-5zM21 26h2v1h-2zM24 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM31 26h1v1h-1zM4 27h1v1h-1zM10 27h1v1h-1zM12 27h1v1h-1zM14 27h1v1h-1zM17 27h1v1h-1zM19 27h1v1h-1zM24 27h1v1h-1zM28 27h4v1h-4zM4 28h1v1h-1zM6 28h3v1h-3zM10 28h1v1h-1zM14 28h3v1h-3zM18 28h4v1h-4zM24 28h5v1h-5zM31 28h2v1h-2zM4 29h1v1h-1zM6 29h3v1h-3zM10 29h1v1h-1zM12 29h1v1h-1zM15 29h2v1h-2zM18 29h1v1h-1zM21 29h1v1h-1zM24 29h1v1h-1zM26 29h6v1h-6zM4 30h1v1h-1zM6 30h3v1h-3zM10 30h1v1h-1zM21 30h1v1h-1zM23 30h2v1h-2zM28 30h3v1h-3zM32 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM13 31h1v1h-1zM17 31h2v1h-2zM21 31h4v1h-4zM28 31h1v1h-1zM31 31h1v1h-1zM4 32h7v1h-7zM12 32h2v1h-2zM15 32h2v1h-2zM21 32h1v1h-1zM24 32h2v1h-2zM28 32h1v1h-1zM31 32h1v1h-1z"/></svg>
+<label for="book-share-url" class="book-share-sr" data-i18n="shareUrlLabel">Link zur Buchseite</label>
+<input id="book-share-url" class="book-share-url" type="text" value="https://souveraenes-geburtsrecht.de/" readonly spellcheck="false">
+<div class="book-share-actions">
+<button id="book-share-copy" type="button" data-i18n="shareCopy">Link kopieren</button>
+<button id="book-share-native" type="button" data-i18n="shareNative">Buch teilen</button>
+</div>
+<p class="book-share-status" id="book-share-status" role="status" aria-live="polite"></p>
+</dialog>
 <footer class="footer"><div class="wrap"><p>© Michael Rau · 2026</p><a href="/wissen/" data-i18n="knowledgeLink">Wissensbibliothek</a><a href="/ueber-das-buch/" data-i18n="aboutLink">Über das Buch</a><a href="https://autor-michael-rau.de/" data-i18n="authorLink">Über den Autor</a><a href="mailto:kontakt@autor-michael-rau.de" style="color:inherit;overflow-wrap:anywhere"><span data-i18n="contactLabel">Kontakt</span>: kontakt@autor-michael-rau.de</a><span style="display:inline-flex;flex-wrap:wrap;gap:12px;margin-inline:8px"><a style="color:inherit" href="https://autor-michael-rau.de/impressum/" data-i18n="legalImprint">Impressum</a><a style="color:inherit" href="https://autor-michael-rau.de/datenschutz/" data-i18n="legalPrivacy">Datenschutz</a></span></div></footer>
 <script>
 (function(){
 "use strict";
 const i18n={
-de:{readerReviewsTitle:"Leserstimmen zum Buch",readerReviewsLink:"Rezensionen auf Amazon lesen","legalImprint":"Impressum","legalPrivacy":"Datenschutz","contactLabel":"Kontakt","aboutLink":"Über das Buch","authorLink":"Über den Autor",knowledgeLink:"Wissensbibliothek",reelEyebrow:"Das Buch-Reel",reelHeading:"Wie viel von Ihrem Leben gehört wirklich Ihnen?",reelMotto:"Souveränität beginnt mit Wissen. Und Wissen eröffnet Möglichkeiten.",reelInfo:"1:12 Min. · Deutsch · Musik und Liedtext",reelOpen:"Video separat öffnen",skip:"Zum Inhalt",bookJump:"Zum Buch",eyebrow1:"Würde · Freiheit · Selbstbestimmung",attention1:"Was bedeutet es eigentlich,",attention2:"ein souveräner Mensch zu sein?",discover:"Gedanken entdecken",eyebrow2:"Geburt und Rechte",interest:"Wir werden mit Rechten geboren. Doch wie viel wissen wir tatsächlich über sie?",eyebrow3:"Wissen und Möglichkeiten",desire:"Wer seine Rechte kennt, kann sein Leben bewusster und selbstbestimmter gestalten.",eyebrow4:"Das Buch",bookNoteTitle:"Freiheit ist kein selbstverständliches Erbe.",bookNote1:"Generationen vor uns haben für Rechte und Freiheiten gekämpft, die heute unseren Alltag prägen.",bookNote2:"Wir sind in eine Welt hineingeboren worden, deren Errungenschaften wir häufig als selbstverständlich betrachten, ohne ihre Entstehung und ihre Bedeutung wirklich zu kennen.",bookNote3:"Doch was wir nicht verstehen, können wir nur schwer wertschätzen. Und was wir nicht wertschätzen, werden wir möglicherweise eines Tages verlieren.",bookNoteBook:"Ein souveränes Geburtsrecht",bookNoteClosing:"Bewusstsein schaffen. Verantwortung verstehen. Zukunft gestalten.",buy:"Jetzt auf Amazon entdecken",format:"Verfügbare Buchausgaben und Preise auf Amazon ansehen.",kindleHint:"Kein Kindle-Gerät erforderlich. Kostenlose Lese-App. Kein Abo nötig.",kindleLink:"Kindle – einfach erklärt: So lesen Sie das Buch"},
-en:{readerReviewsTitle:"Reader feedback on the book",readerReviewsLink:"Read reviews on Amazon","legalImprint":"Legal notice","legalPrivacy":"Privacy policy","contactLabel":"Contact","aboutLink":"About the book","authorLink":"About the author",knowledgeLink:"Knowledge library",reelEyebrow:"The book reel",reelHeading:"How much of your life is truly yours?",reelMotto:"Sovereignty begins with knowledge. And knowledge opens up possibilities.",reelInfo:"1:12 min · German · Music and lyrics",reelOpen:"Open video separately",skip:"Skip to content",bookJump:"Discover the book",eyebrow1:"Dignity · Freedom · Self-determination",attention1:"What does it really mean",attention2:"to be a sovereign human being?",discover:"Explore the ideas",eyebrow2:"Birth and rights",interest:"We are born with rights. But how much do we really know about them?",eyebrow3:"Knowledge and possibilities",desire:"Knowing your rights can help you live more consciously and make your own decisions.",eyebrow4:"The book",bookNoteTitle:"Freedom is not an inheritance we can take for granted.",bookNote1:"Generations before us fought for rights and freedoms that shape our everyday lives today.",bookNote2:"We were born into a world whose achievements we often take for granted, without truly knowing their origins or significance.",bookNote3:"Yet what we do not understand is difficult to appreciate. And what we fail to appreciate, we may one day lose.",bookNoteBook:"Ein souveränes Geburtsrecht",bookNoteClosing:"Raise awareness. Understand responsibility. Shape the future.",buy:"Discover it on Amazon",format:"See available editions and prices on Amazon. The book is in German.",kindleHint:"No Kindle device required. Free reading app. No subscription needed.",kindleLink:"Kindle, made simple: How to read the book"}
+de:{shareOpen:"Buch weitergeben",shareTitle:"Dieses Buch weiterempfehlen",shareClose:"Schließen",shareUrlLabel:"Link zur Buchseite",shareCopy:"Link kopieren",shareNative:"Buch teilen",shareCopied:"Link kopiert.",shareFallback:"Teilen nicht verfügbar. Link kopiert.",shareManual:"Link auswählen und manuell kopieren.",readerReviewsTitle:"Leserstimmen zum Buch",readerReviewsLink:"Rezensionen auf Amazon lesen","legalImprint":"Impressum","legalPrivacy":"Datenschutz","contactLabel":"Kontakt","aboutLink":"Über das Buch","authorLink":"Über den Autor",knowledgeLink:"Wissensbibliothek",reelEyebrow:"Das Buch-Reel",reelHeading:"Wie viel von Ihrem Leben gehört wirklich Ihnen?",reelMotto:"Souveränität beginnt mit Wissen. Und Wissen eröffnet Möglichkeiten.",reelInfo:"1:12 Min. · Deutsch · Musik und Liedtext",reelOpen:"Video separat öffnen",skip:"Zum Inhalt",bookJump:"Zum Buch",eyebrow1:"Würde · Freiheit · Selbstbestimmung",attention1:"Was bedeutet es eigentlich,",attention2:"ein souveräner Mensch zu sein?",discover:"Gedanken entdecken",eyebrow2:"Geburt und Rechte",interest:"Wir werden mit Rechten geboren. Doch wie viel wissen wir tatsächlich über sie?",eyebrow3:"Wissen und Möglichkeiten",desire:"Wer seine Rechte kennt, kann sein Leben bewusster und selbstbestimmter gestalten.",eyebrow4:"Das Buch",bookNoteTitle:"Freiheit ist kein selbstverständliches Erbe.",bookNote1:"Generationen vor uns haben für Rechte und Freiheiten gekämpft, die heute unseren Alltag prägen.",bookNote2:"Wir sind in eine Welt hineingeboren worden, deren Errungenschaften wir häufig als selbstverständlich betrachten, ohne ihre Entstehung und ihre Bedeutung wirklich zu kennen.",bookNote3:"Doch was wir nicht verstehen, können wir nur schwer wertschätzen. Und was wir nicht wertschätzen, werden wir möglicherweise eines Tages verlieren.",bookNoteBook:"Ein souveränes Geburtsrecht",bookNoteClosing:"Bewusstsein schaffen. Verantwortung verstehen. Zukunft gestalten.",buy:"Jetzt auf Amazon entdecken",format:"Verfügbare Buchausgaben und Preise auf Amazon ansehen.",kindleHint:"Kein Kindle-Gerät erforderlich. Kostenlose Lese-App. Kein Abo nötig.",kindleLink:"Kindle – einfach erklärt: So lesen Sie das Buch"},
+en:{shareOpen:"Share this book",shareTitle:"Recommend this book",shareClose:"Close",shareUrlLabel:"Link to the book page",shareCopy:"Copy link",shareNative:"Share book",shareCopied:"Link copied.",shareFallback:"Sharing unavailable. Link copied.",shareManual:"Select and copy the link manually.",readerReviewsTitle:"Reader feedback on the book",readerReviewsLink:"Read reviews on Amazon","legalImprint":"Legal notice","legalPrivacy":"Privacy policy","contactLabel":"Contact","aboutLink":"About the book","authorLink":"About the author",knowledgeLink:"Knowledge library",reelEyebrow:"The book reel",reelHeading:"How much of your life is truly yours?",reelMotto:"Sovereignty begins with knowledge. And knowledge opens up possibilities.",reelInfo:"1:12 min · German · Music and lyrics",reelOpen:"Open video separately",skip:"Skip to content",bookJump:"Discover the book",eyebrow1:"Dignity · Freedom · Self-determination",attention1:"What does it really mean",attention2:"to be a sovereign human being?",discover:"Explore the ideas",eyebrow2:"Birth and rights",interest:"We are born with rights. But how much do we really know about them?",eyebrow3:"Knowledge and possibilities",desire:"Knowing your rights can help you live more consciously and make your own decisions.",eyebrow4:"The book",bookNoteTitle:"Freedom is not an inheritance we can take for granted.",bookNote1:"Generations before us fought for rights and freedoms that shape our everyday lives today.",bookNote2:"We were born into a world whose achievements we often take for granted, without truly knowing their origins or significance.",bookNote3:"Yet what we do not understand is difficult to appreciate. And what we fail to appreciate, we may one day lose.",bookNoteBook:"Ein souveränes Geburtsrecht",bookNoteClosing:"Raise awareness. Understand responsibility. Shape the future.",buy:"Discover it on Amazon",format:"See available editions and prices on Amazon. The book is in German.",kindleHint:"No Kindle device required. Free reading app. No subscription needed.",kindleLink:"Kindle, made simple: How to read the book"}
 };
 const buttons=document.querySelectorAll("[data-lang]");function setLang(lang){if(!Object.hasOwn(i18n,lang))return;document.documentElement.lang=lang;document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(Object.hasOwn(i18n[lang],key))el.textContent=i18n[lang][key]});buttons.forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.lang===lang)));document.querySelector(".cover").alt=lang==="en"?"Original cover of Ein souveränes Geburtsrecht by Michael Rau":"Originalcover: Ein souveränes Geburtsrecht von Michael Rau";}
 buttons.forEach(button=>button.addEventListener("click",()=>setLang(button.dataset.lang)));
+
+const shareDialog=document.getElementById("book-share-dialog");
+const shareTrigger=document.querySelector(".book-share-trigger");
+const shareUrl=document.getElementById("book-share-url");
+const shareStatus=document.getElementById("book-share-status");
+function setShareStatus(key){
+  shareStatus.dataset.i18n=key;
+  shareStatus.textContent=i18n[document.documentElement.lang==="en"?"en":"de"][key];
+}
+function resetShareStatus(){delete shareStatus.dataset.i18n;shareStatus.textContent="";}
+shareTrigger.addEventListener("click",()=>{
+  resetShareStatus();
+  if(!shareDialog.open)shareDialog.showModal();
+});
+shareDialog.addEventListener("close",()=>shareTrigger.focus());
+shareDialog.addEventListener("click",event=>{
+  if(event.target!==shareDialog)return;
+  const r=shareDialog.getBoundingClientRect();
+  if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)shareDialog.close();
+});
+async function copyBookLink(fallback=false){
+  try{
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      await navigator.clipboard.writeText(shareUrl.value);
+      setShareStatus(fallback?"shareFallback":"shareCopied");return;
+    }
+  }catch(error){}
+  shareUrl.focus();shareUrl.select();shareUrl.setSelectionRange(0,shareUrl.value.length);
+  try{
+    if(document.execCommand("copy")){
+      setShareStatus(fallback?"shareFallback":"shareCopied");return;
+    }
+  }catch(error){}
+  setShareStatus("shareManual");
+}
+document.getElementById("book-share-copy").addEventListener("click",()=>copyBookLink());
+document.getElementById("book-share-native").addEventListener("click",async()=>{
+  resetShareStatus();
+  if(typeof navigator.share==="function"){
+    try{await navigator.share({title:"Ein souveränes Geburtsrecht – Michael Rau",url:shareUrl.value});return;}
+    catch(error){if(error&&error.name==="AbortError")return;}
+  }
+  await copyBookLink(true);
+});
 })();
 </script>
 </body>
