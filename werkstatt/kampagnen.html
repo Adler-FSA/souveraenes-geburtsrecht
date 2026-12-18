@@ -82,6 +82,14 @@ button.download{border:0;font:inherit;font-size:.88rem;font-weight:700;cursor:po
 .journey-track .journey-track-title{overflow-wrap:anywhere}
 .journey-track .journey-track-time{flex:none;font-variant-numeric:tabular-nums;font-size:.78rem;opacity:.85}
 .journey-note{font-size:.8rem;color:var(--muted);margin:12px 0 0}
+.journey-section [hidden]{display:none!important}
+.journey-mode{border:1px solid var(--line);background:var(--paper);padding:0 12px;margin:0 0 16px}
+.journey-mode .journey-option{margin:0;min-height:48px}
+.journey-test-jumps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:14px 0}
+.journey-test-jumps button{justify-content:center;text-align:center}
+.journey-test-jumps button:disabled,#journey-mix-start:disabled{opacity:.55;cursor:default}
+.journey-test-queue p{margin:10px 0}
+.journey-test-status{font-size:.84rem;color:var(--muted);min-height:1.55em}
 @media(max-width:700px){.journey-layout{grid-template-columns:1fr}.journey-stage{padding:15px}.journey-stage video{width:min(100%,300px)}.journey-queue{padding:14px}.journey-list{max-height:340px}}
 
 </style>
@@ -122,7 +130,10 @@ button.download{border:0;font:inherit;font-size:.88rem;font-weight:700;cursor:po
 <section class="reels-section journey-section" id="musikalische-buchreise" aria-labelledby="journey-heading">
  <h2 id="journey-heading" data-i18n="journeyHeading">Die musikalische Buchreise</h2>
  <p class="journey-intro" data-i18n="journeyIntro">Erlebe die Kapitel als zusammenhängende musikalische Reise. Jedes fertige Reel folgt automatisch auf das vorherige.</p>
- <div class="journey-layout">
+ <div class="journey-mode">
+  <label class="journey-option"><input id="journey-mix-mode" type="checkbox" autocomplete="off" aria-controls="journey-original journey-mix"><span data-i18n="journeyMixOption">Weiche Übergänge testen · Kapitel 01–07</span></label>
+ </div>
+ <div class="journey-layout" id="journey-original">
   <div class="journey-stage">
    <h3 id="journey-current" aria-live="polite"></h3>
    <p class="journey-position" id="journey-position"></p>
@@ -141,6 +152,29 @@ button.download{border:0;font:inherit;font-size:.88rem;font-weight:700;cursor:po
    <label class="journey-option"><input id="journey-trailers" type="checkbox"><span data-i18n="journeyTrailers">Beide Buchtrailer mit abspielen</span></label>
    <ol class="journey-list" id="journey-list" aria-label="Abspielreihenfolge / Playback order"></ol>
    <p class="journey-note" data-i18n="journeyNote">Die Liste wächst automatisch mit jedem weiteren fertig eingebauten Kapitel-Reel. Wähle einen Eintrag, um direkt dort zu beginnen.</p>
+  </div>
+ </div>
+ <div class="journey-layout" id="journey-mix" hidden>
+  <div class="journey-stage">
+   <h3 data-i18n="journeyMixHeading">Buchreise · Übergangstest</h3>
+   <p class="journey-position" data-i18n="journeyMixDuration">Kapitel 01–07 · 6:54 Min.</p>
+   <video id="journey-mix-video" controls playsinline preload="none" width="720" height="1280" poster="../reels/kapitel-01-das-recht-mensch-zu-sein.jpg"></video>
+  </div>
+  <div class="journey-queue journey-test-queue">
+   <h3 data-i18n="journeyMixHeading">Buchreise · Übergangstest</h3>
+   <p data-i18n="journeyMixDescription">Separate Hör- und Sehprobe mit sechs individuell unterschiedlich langen Bild- und Tonüberblendungen. Die Original-Reels bleiben unverändert.</p>
+   <button class="journey-start" type="button" id="journey-mix-start" disabled><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 5v14l11-7L8 5Z" fill="currentColor"/></svg><span data-i18n="journeyMixStart">Testfassung von Anfang an starten</span></button>
+   <p class="journey-note" data-i18n="journeyMixJump">Direkt vor einen Übergang springen:</p>
+   <div class="journey-test-jumps" id="journey-mix-jumps">
+    <button class="journey-track" type="button" disabled data-seek="50.208">01 → 02 · 0:50</button>
+    <button class="journey-track" type="button" disabled data-seek="108.042">02 → 03 · 1:48</button>
+    <button class="journey-track" type="button" disabled data-seek="169">03 → 04 · 2:49</button>
+    <button class="journey-track" type="button" disabled data-seek="228.583">04 → 05 · 3:49</button>
+    <button class="journey-track" type="button" disabled data-seek="279.625">05 → 06 · 4:40</button>
+    <button class="journey-track" type="button" disabled data-seek="345.875">06 → 07 · 5:46</button>
+   </div>
+   <p class="journey-test-status" id="journey-mix-status" role="status" aria-live="polite"></p>
+   <p class="journey-note" data-i18n="journeyMixNote">Nur die sieben Kapitel-Reels, ohne Buchtrailer. Häkchen entfernen, um zur bisherigen Wiedergabe zurückzukehren.</p>
   </div>
  </div>
 </section>
@@ -526,6 +560,8 @@ ytInit();
 /* The playlist is derived from existing approved reel cards; no duplicate video list. */
 Object.assign(dict.de,{"journeyJump":"Die musikalische Buchreise","journeyHeading":"Die musikalische Buchreise","journeyIntro":"Erlebe die Kapitel als zusammenhängende musikalische Reise. Jedes fertige Reel folgt automatisch auf das vorherige.","journeyPrev":"Zurück","journeyNext":"Weiter","journeyQueue":"Abspielreihenfolge","journeyStart":"Buchreise von Anfang an starten","journeyTrailers":"Beide Buchtrailer mit abspielen","journeyNote":"Die Liste wächst automatisch mit jedem weiteren fertig eingebauten Kapitel-Reel. Wähle einen Eintrag, um direkt dort zu beginnen.","journeyPlay":"Abspielen","journeyPause":"Pause","journeyResume":"Fortsetzen","journeyRestart":"Neu starten","journeyReady":"Bereit zum Abspielen.","journeyPlaying":"Die musikalische Buchreise läuft.","journeyPaused":"Pausiert – jederzeit fortsetzen.","journeyBlocked":"Bitte Fortsetzen antippen. Dein Browser verlangt einen erneuten Start.","journeyError":"Das Video konnte nicht geladen werden. Erneut abspielen oder weiter zum nächsten Reel.","journeyDone":"Du hast alle ausgewählten Reels angesehen.","journeyEmpty":"Noch keine Reels verfügbar.","journeyChapters":"Kapitel fertig","journeyTotal":"Gesamtlaufzeit","journeyAbout":"ca.","journeyMinutes":"Min.","journeyVideo":"Reel","journeyTrailerLabel":"Buchtrailer"});
 Object.assign(dict.en,{"journeyJump":"The musical book journey","journeyHeading":"The musical book journey","journeyIntro":"Experience the chapters as one continuous musical journey. Each finished reel automatically follows the previous one.","journeyPrev":"Previous","journeyNext":"Next","journeyQueue":"Playback order","journeyStart":"Start the journey from the beginning","journeyTrailers":"Include both book trailers","journeyNote":"The list automatically grows whenever another completed chapter reel is added. Select an entry to start there directly.","journeyPlay":"Play","journeyPause":"Pause","journeyResume":"Resume","journeyRestart":"Start again","journeyReady":"Ready to play.","journeyPlaying":"The musical book journey is playing.","journeyPaused":"Paused — resume whenever you like.","journeyBlocked":"Tap Resume. Your browser requires another play action.","journeyError":"The video could not load. Try playing it again or continue to the next reel.","journeyDone":"You have watched all selected reels.","journeyEmpty":"No reels available yet.","journeyChapters":"chapters ready","journeyTotal":"Total runtime","journeyAbout":"approx.","journeyMinutes":"min","journeyVideo":"Reel","journeyTrailerLabel":"Book trailer"});
+Object.assign(dict.de,{journeyMixOption:"Weiche Übergänge testen · Kapitel 01–07",journeyMixHeading:"Buchreise · Übergangstest",journeyMixDuration:"Kapitel 01–07 · 6:54 Min.",journeyMixDescription:"Separate Hör- und Sehprobe mit sechs individuell unterschiedlich langen Bild- und Tonüberblendungen. Die Original-Reels bleiben unverändert.",journeyMixStart:"Testfassung von Anfang an starten",journeyMixJump:"Direkt vor einen Übergang springen:",journeyMixNote:"Nur die sieben Kapitel-Reels, ohne Buchtrailer. Häkchen entfernen, um zur bisherigen Wiedergabe zurückzukehren.",journeyMixLoad:"Testfassung wird geladen …",journeyMixReady:"Testfassung ist bereit. Jetzt abspielen.",journeyMixFetchError:"Die Testfassung konnte nicht geladen werden. Häkchen entfernen und erneut setzen, um es nochmals zu versuchen.",journeyMixError:"Die Testfassung konnte nicht abgespielt werden. Bitte im Player auf Abspielen tippen oder zur Originalfassung zurückkehren."});
+Object.assign(dict.en,{journeyMixOption:"Test smooth transitions · Chapters 01–07",journeyMixHeading:"Book journey · Transition test",journeyMixDuration:"Chapters 01–07 · 6:54 min",journeyMixDescription:"Separate listening and viewing preview with six individually timed visual and audio crossfades. The original reels remain unchanged.",journeyMixStart:"Start preview from the beginning",journeyMixJump:"Jump directly before a transition:",journeyMixNote:"Only the seven chapter reels, without book trailers. Uncheck the option to return to the original playback.",journeyMixLoad:"Loading preview …",journeyMixReady:"Preview ready. Press Play.",journeyMixFetchError:"Could not load the preview. Uncheck and recheck the option to try again.",journeyMixError:"The preview could not be played. Tap Play in the player or return to the original version."});
 const journey={chapters:[],trailers:[],queue:[],index:-1,started:false,finished:false,state:"journeyReady",revision:0,expectedSource:""};
 function journeyTime(seconds){if(!Number.isFinite(seconds))return "–";const t=Math.max(0,Math.round(seconds));return Math.floor(t/60)+":"+String(t%60).padStart(2,"0")}
 function journeyTracks(selector,trailer){
@@ -621,6 +657,64 @@ function journeyInit(){
  journeyRebuild(true);
 }
 journeyInit();
+function journeyMixInit(){
+ const box=$("journey-mix-mode"),original=$("journey-original"),mix=$("journey-mix"),player=$("journey-mix-video"),status=$("journey-mix-status");
+ const start=$("journey-mix-start"),jumps=Array.from($("journey-mix-jumps").querySelectorAll("[data-seek]"));
+ // The identical rendered MP4 is assembled locally from five verified parts.
+ // Nothing is downloaded until the optional test mode is enabled.
+ const sizes=[6000000,6000000,6000000,6000000,5521779];
+ let wanted=null,revision=0,controller=null,mediaURL="";
+ const setStatus=key=>{status.dataset.i18n=key;status.textContent=key?dict[lang][key]:""};
+ function enable(flag){start.disabled=!flag;jumps.forEach(b=>b.disabled=!flag)}
+ async function prepare(){
+  if(mediaURL){enable(true);setStatus("journeyMixReady");return}
+  const job=new AbortController();controller=job;enable(false);setStatus("journeyMixLoad");
+  try{
+   const buffers=await Promise.all(sizes.map(async(size,i)=>{
+    const part=String(i).padStart(2,"0");
+    const r=await fetch("../reels/test-buchreise/buchreise-01-07-test.part-"+part,{signal:job.signal});
+    if(!r.ok)throw Error("part "+part);
+    const bytes=await r.arrayBuffer();
+    if(bytes.byteLength!==size)throw Error("part size "+part);
+    return bytes;
+   }));
+   if(controller!==job||!box.checked)return;
+   mediaURL=URL.createObjectURL(new Blob(buffers,{type:"video/mp4"}));
+   player.preload="metadata";player.src=mediaURL;player.load();
+   enable(true);setStatus("journeyMixReady");
+  }catch(e){if(controller===job&&box.checked){enable(false);setStatus("journeyMixFetchError")}}
+  finally{if(controller===job)controller=null}
+ }
+ // No mode changes persist across page reloads. No music starts from a checkbox alone.
+ box.checked=false; original.hidden=false;mix.hidden=true; enable(false);
+ box.addEventListener("change",()=>{
+  revision++;wanted=null;setStatus("");
+  if(box.checked){$("journey-video").pause();original.hidden=true;mix.hidden=false;prepare()}
+  else{if(controller){controller.abort();controller=null}player.pause();mix.hidden=true;original.hidden=false}
+ });
+ function jump(t){
+  if(!box.checked||!mediaURL)return;
+  const rev=++revision;wanted=t;setStatus("journeyMixLoad");
+  function seek(){
+   if(wanted!==null&&player.readyState>=1){
+    try{player.currentTime=Math.min(wanted,player.duration||wanted);wanted=null}catch(e){}
+   }
+  }
+  seek();
+  // Call play directly in the user gesture, including on iPad/Safari.
+  try{const p=player.play();if(p?.catch)p.catch(()=>{if(rev===revision){wanted=null;setStatus("journeyMixError")}})}catch(e){if(rev===revision){wanted=null;setStatus("journeyMixError")}}
+ }
+ start.addEventListener("click",()=>jump(0));
+ jumps.forEach(b=>b.addEventListener("click",()=>jump(Number(b.dataset.seek))));
+ player.addEventListener("loadedmetadata",()=>{
+  if(wanted!==null&&box.checked){try{player.currentTime=Math.min(wanted,player.duration);wanted=null}catch(e){}}
+ });
+ player.addEventListener("playing",()=>setStatus(""));
+ player.addEventListener("seeked",()=>{if(!player.paused)setStatus("")});
+ player.addEventListener("error",()=>{if(box.checked&&mediaURL){URL.revokeObjectURL(mediaURL);mediaURL="";enable(false);setStatus("journeyMixFetchError")}});
+ player.addEventListener("play",()=>{if(!box.checked)player.pause()});
+}
+journeyMixInit();
 
 const restore=new URLSearchParams(location.search);
 const restoreIndex=campaigns.findIndex(c=>c.n===restore.get("motiv"));
@@ -630,7 +724,7 @@ renderMotif(true);
 if(restore.get("lang")==="en")setLang("en");
 window.addEventListener("pageshow",e=>{if(e.persisted){transferBusy=false;download.disabled=!image.complete||!image.naturalWidth;sampleDownload.disabled=!sampleBlob;$("original-status").textContent="";if(sampleBlob)sampleStatus.textContent=dict[lang].sampleReady}});
 })();</script>
-<script>document.querySelectorAll(".reel-card video,#journey-video").forEach(v=>v.addEventListener("play",()=>document.querySelectorAll(".reel-card video,#journey-video").forEach(other=>{if(other!==v)other.pause()})));</script>
+<script>document.querySelectorAll(".reel-card video,#journey-video,#journey-mix-video").forEach(v=>v.addEventListener("play",()=>document.querySelectorAll(".reel-card video,#journey-video,#journey-mix-video").forEach(other=>{if(other!==v)other.pause()})));</script>
 </body></html>
 
 
