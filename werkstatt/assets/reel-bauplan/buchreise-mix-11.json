@@ -2,13 +2,14 @@
   "title": "Die musikalische Buchreise",
   "approval": {
     "date": "2026-12-18",
-    "scope": "Author approved the transition style on 18 Dec 2026 after the successful 7-chapter playback test and the completed 10-track mix on 18 Dec 2026. Author authorized integration of the unchanged Reel 09 on 18 Dec 2026. The 11-track mix retains the first eight transitions; two new transitions are individually timed for listening review.",
+    "scope": "Author approved the transition style and the completed 10-track mix on 18 Dec 2026, authorized integration of the unchanged Reel 09, and explicitly approved the completed 11-track mix including the two new transitions on 18 Dec 2026. The first eight transitions are retained.",
     "target_tracks": 30,
     "current_tracks": 11,
     "chapter_tracks": 9,
     "remaining_chapters": 19,
     "landingpage": "unchanged; publish highlight only after all 30 available and final approval",
-    "mix_review_status": "awaiting_author_listening_review"
+    "mix_review_status": "approved_by_author",
+    "mix_approval_date": "2026-12-18"
   },
   "render": {
     "width": 720,
@@ -126,7 +127,7 @@
     {
       "title": "Buchtrailer · Souveränität beginnt mit Wissen.",
       "path": "reels/souveraenitaet-beginnt-mit-wissen.mp4",
-      "duration_seconds": 72.0,
+      "duration_seconds": 72,
       "start_seconds": 585.5,
       "measured_lufs": -16.09,
       "gain_db": 0.79,
@@ -196,7 +197,7 @@
       "to_track": "09 · Mehr als mein Name",
       "duration_seconds": 1.5,
       "mix_start_seconds": 519.5,
-      "approval": "new_transition_for_listening_review",
+      "approval": "approved_by_author_2026-12-18",
       "timing_basis": "Reel 08 last lyric cue ends at 63.079 s; fade starts at 65.042 s. Reel 09 vocals start at 8.966 s. Decaying outro and instrumental intro."
     },
     {
@@ -204,7 +205,7 @@
       "to_track": "Buchtrailer · Souveränität beginnt mit Wissen.",
       "duration_seconds": 1.25,
       "mix_start_seconds": 585.5,
-      "approval": "new_transition_for_listening_review",
+      "approval": "approved_by_author_2026-12-18",
       "timing_basis": "Fade begins at 66.000 s, in the quiet final decay of Reel 09 (last 1.25 s approximately -28 to -34 dB RMS in 0.25 s windows). Closing trailer begins quietly. Final lyric subtitle extends beyond source audio duration, so transition is based on actual audio tail rather than subtitle ending."
     }
   ],
