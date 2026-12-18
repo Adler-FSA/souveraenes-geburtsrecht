@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "chapter": "09",
+  "chapter_title": "Der Mensch, die natürliche Person und die juristische Person",
+  "song_title": "Mehr als mein Name",
+  "source_audio": "Hinter jedem Namen.m4a",
+  "audio_duration_seconds": 67.2,
+  "source_timestamps": "embedded mov_text track: exact cue starts, rounded to nearest 25fps video frame; last subtitle end extends beyond audio; output duration based on full audio stream, not subtitle container duration",
+  "fps": 25,
+  "width": 1080,
+  "height": 1920,
+  "reference": "freigegebener Reel-Bauplan 05–08; original motifs from workshop",
+  "approval_status": "Am 18.12.2026 durch den Autor freigegeben – Einbau in Werkstatt und Buchreise",
+  "scenes": [
+    {
+      "start": 0,
+      "motif": "09",
+      "lines": []
+    },
+    {
+      "start": 8.966,
+      "motif": "09",
+      "lines": [
+        "Mein Name steht",
+        "auf einem Papier,"
+      ]
+    },
+    {
+      "start": 13.117,
+      "motif": "21",
+      "lines": [
+        "doch meine Träume",
+        "stehen nicht hier."
+      ]
+    },
+    {
+      "start": 16.712,
+      "motif": "13",
+      "lines": [
+        "Was ich beruflich tue,",
+        "hat einen Sinn,"
+      ]
+    },
+    {
+      "start": 20.313,
+      "motif": "09",
+      "lines": [
+        "doch es erzählt nicht alles,",
+        "was ich bin."
+      ]
+    },
+    {
+      "start": 23.438,
+      "motif": "03",
+      "lines": [
+        "Ich trage Erfahrungen",
+        "tief in mir,"
+      ]
+    },
+    {
+      "start": 27.542,
+      "motif": "21",
+      "lines": [
+        "und meine Hoffnung",
+        "teile ich mit dir."
+      ]
+    },
+    {
+      "start": 30.722,
+      "motif": "07",
+      "lines": [
+        "Ich finde meinen Platz",
+        "in dieser Welt,"
+      ]
+    },
+    {
+      "start": 34.37,
+      "motif": "27",
+      "lines": [
+        "in der auch das,",
+        "was uns verbindet, zählt."
+      ]
+    },
+    {
+      "start": 39.993,
+      "motif": "09",
+      "lines": [
+        "Ich bin mehr",
+        "als mein Name allein,"
+      ]
+    },
+    {
+      "start": 43.431,
+      "motif": "02",
+      "lines": [
+        "ich darf in dieser Welt",
+        "ich selber sein."
+      ]
+    },
+    {
+      "start": 47.226,
+      "motif": "28",
+      "lines": [
+        "Mit meinen Träumen,",
+        "mit Herz und Verstand,"
+      ]
+    },
+    {
+      "start": 50.701,
+      "motif": "04",
+      "lines": [
+        "bin ich ein Mensch –",
+        "und reich dir die Hand."
+      ]
+    },
+    {
+      "start": 58.287,
+      "motif": "29",
+      "lines": [
+        "Hinter jedem Namen lebt ein Mensch."
+      ]
+    }
+  ],
+  "output_duration_seconds": 67.213,
+  "review_video_sha256": "14eca6f249ba810fde291f52e091d600ec82a424377111e13621598c7d9a5dc8",
+  "video_bytes": 9345121,
+  "quality_checks": {
+    "video_frames": 1680,
+    "all_transitions_verified": true,
+    "audio_full_decode_verified": true,
+    "audio_full_comparison_correlation": 0.99965,
+    "source_lyrics_exact": true,
+    "closing_card_seconds": 8.913
+  },
+  "approval_date": "2026-12-18",
+  "render_recipe": "render-reel.py (freigegebene gemeinsame Vorlage)"
+}
