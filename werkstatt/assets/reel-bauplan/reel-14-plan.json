@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "chapter": "14",
+  "chapter_title": "Wem gehört meine Lebenszeit?",
+  "song_title": "Das Leben wartet nicht",
+  "source_audio": "Deine Lebenszeit.m4a",
+  "audio_sha256": "d4626fe127666874de1f6e70a5bea55726d0d212b39ff13d99624e6597817d78",
+  "audio_duration_seconds": 52.4,
+  "source_timestamps": "embedded mov_text track: exact cue starts rounded to nearest 25fps video frame; final subtitle ends at 54.021 s, after source audio, so the complete audio stream (52.400 s) determines the video duration. Closing card stays visible until audio ends.",
+  "fps": 25,
+  "width": 1080,
+  "height": 1920,
+  "reference": "freigegebener Reel-Bauplan 05–13; unveränderte Szenen- und Abschlussvorlage; Originalmotive aus der Werkstatt; 13 gesungene Textzeilen nach eingebetteten Zeitmarken.",
+  "song_authorization_date": "2026-12-20",
+  "approval_status": "Am 20.12.2026 durch den Autor freigegeben; Einbau in Werkstatt und Buchreise genehmigt.",
+  "scenes": [
+    {
+      "start": 0,
+      "motif": "14",
+      "lines": [],
+      "reason": "Kurzer instrumentaler Einstieg mit Kapitelmotiv 14"
+    },
+    {
+      "start": 0.184,
+      "motif": "14",
+      "lines": [
+        "Wir planen morgen, Tag für Tag,"
+      ],
+      "source_lyric": "Wir planen morgen, Tag für Tag,",
+      "source_cue_end": 3.655,
+      "reason": "Sanduhr und die tägliche Zeitplanung"
+    },
+    {
+      "start": 3.655,
+      "motif": "21",
+      "lines": [
+        "was uns die Zukunft bringen mag."
+      ],
+      "source_lyric": "was uns die Zukunft bringen mag.",
+      "source_cue_end": 6.701,
+      "reason": "Blick von zwei Generationen in die Zukunft"
+    },
+    {
+      "start": 6.701,
+      "motif": "28",
+      "lines": [
+        "Doch während wir nach vorne sehn,"
+      ],
+      "source_lyric": "Doch während wir nach vorne sehn,",
+      "source_cue_end": 10.092,
+      "reason": "Mensch blickt in den Horizont"
+    },
+    {
+      "start": 10.092,
+      "motif": "14",
+      "lines": [
+        "kann uns das Heute still entgehn."
+      ],
+      "source_lyric": "kann uns das Heute still entgehn.",
+      "source_cue_end": 14.129,
+      "reason": "Verrinnende Lebenszeit in Händen und Sanduhr"
+    },
+    {
+      "start": 14.129,
+      "motif": "05",
+      "lines": [
+        "Die Kinder wachsen, Jahr für Jahr,"
+      ],
+      "source_lyric": "Die Kinder wachsen, Jahr für Jahr,",
+      "source_cue_end": 17.577,
+      "reason": "Kinder in der Schule auf ihrem Lebensweg"
+    },
+    {
+      "start": 17.577,
+      "motif": "07",
+      "lines": [
+        "die Eltern tragen graues Haar."
+      ],
+      "source_lyric": "die Eltern tragen graues Haar.",
+      "source_cue_end": 20.657,
+      "reason": "Mehrere Generationen im historischen Alltag"
+    },
+    {
+      "start": 20.657,
+      "motif": "27",
+      "lines": [
+        "Was heute noch",
+        "selbstverständlich ist,"
+      ],
+      "source_lyric": "Was heute noch selbstverständlich ist,",
+      "source_cue_end": 24.161,
+      "reason": "Gemeinsame Zeit und menschliche Begegnung"
+    },
+    {
+      "start": 24.161,
+      "motif": "08",
+      "lines": [
+        "ist morgen das, was du vermisst."
+      ],
+      "source_lyric": "ist morgen das, was du vermisst.",
+      "source_cue_end": 28.137,
+      "reason": "Neues Leben und die vergängliche Zeit mit Kindern"
+    },
+    {
+      "start": 28.137,
+      "motif": "14",
+      "lines": [
+        "Das Leben wartet nicht auf morgen,"
+      ],
+      "source_lyric": "Das Leben wartet nicht auf morgen,",
+      "source_cue_end": 31.551,
+      "reason": "Sanduhr als Leitmotiv"
+    },
+    {
+      "start": 31.551,
+      "motif": "16",
+      "lines": [
+        "nicht auf das Ende aller Sorgen."
+      ],
+      "source_lyric": "nicht auf das Ende aller Sorgen.",
+      "source_cue_end": 35.01,
+      "reason": "Menschen und ihre täglichen wirtschaftlichen Sorgen"
+    },
+    {
+      "start": 35.01,
+      "motif": "21",
+      "lines": [
+        "Sei heute da, wo dein Herz schlägt,"
+      ],
+      "source_lyric": "Sei heute da, wo dein Herz schlägt,",
+      "source_cue_end": 39.007,
+      "reason": "Zwei Generationen in gegenseitiger Zuwendung"
+    },
+    {
+      "start": 39.007,
+      "motif": "27",
+      "lines": [
+        "bei allem, was dein Leben trägt."
+      ],
+      "source_lyric": "bei allem, was dein Leben trägt.",
+      "source_cue_end": 45.314,
+      "reason": "Gemeinschaft, Beziehung und gemeinsame Zeit"
+    },
+    {
+      "start": 45.314,
+      "motif": "29",
+      "lines": [
+        "Deine Lebenszeit ist dein",
+        "kostbarstes Vermögen."
+      ],
+      "source_lyric": "Deine Lebenszeit ist dein kostbarstes Vermögen.",
+      "source_cue_end": 54.021,
+      "reason": "Einheitlicher Buchcover-Abschluss mit QR-Code"
+    }
+  ],
+  "output_duration_seconds": 52.413,
+  "review_video_sha256": "50988346b7e291960d686a2a6f7ba20b197a609dd7a09d1895a1b9db3e0231bc",
+  "video_bytes": 8581608,
+  "quality_checks": {
+    "video_frames": 1310,
+    "all_cue_transitions_verified": true,
+    "audio_full_decode_verified": true,
+    "audio_full_comparison_correlation": 0.99887,
+    "source_lyrics_exact": true,
+    "closing_card_seconds": 7.086
+  },
+  "reel_approval_date": "2026-12-20"
+}
