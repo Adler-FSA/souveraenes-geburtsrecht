@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://souveraenes-geburtsrecht.de/</loc>
   </url>
@@ -40,4 +42,264 @@
     <loc>https://souveraenes-geburtsrecht.de/wissen/was-bedeutet-freiheit/</loc>
   </url>
   <url><loc>https://souveraenes-geburtsrecht.de/wissen/geburtsurkunde-und-rechtsmythen/</loc></url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/01.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-01.png</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-01-das-recht-mensch-zu-sein.jpg</video:thumbnail_loc>
+      <video:title>Das Recht, Mensch zu sein</video:title>
+      <video:description>Kapitel-Reel „Das Recht, Mensch zu sein“ zum Sachbuch Ein souveränes Geburtsrecht von Michael Rau. Menschenwürde, Geburtsrecht, Grundgesetz.</video:description>
+      <video:content_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-01-das-recht-mensch-zu-sein.mp4</video:content_loc>
+      <video:duration>58</video:duration>
+      <video:publication_date>2026-12-15T09:36:25Z</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/02.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-02.png</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-02-frei-geboren.jpg</video:thumbnail_loc>
+      <video:title>Frei geboren – doch was bedeutet Freiheit?</video:title>
+      <video:description>Kapitel-Reel „Frei geboren – doch was bedeutet Freiheit?“ zum Sachbuch Ein souveränes Geburtsrecht von Michael Rau. Freiheit, Grundrechte, Selbstbestimmung.</video:description>
+      <video:content_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-02-frei-geboren.mp4</video:content_loc>
+      <video:duration>60</video:duration>
+      <video:publication_date>2026-12-15T10:02:35Z</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/03.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-03.png</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-03-das-naturrecht.jpg</video:thumbnail_loc>
+      <video:title>Das Naturrecht</video:title>
+      <video:description>Kapitel-Reel „Das Naturrecht“ zum Sachbuch Ein souveränes Geburtsrecht von Michael Rau. Naturrecht, Positives Recht, Rechtsgeschichte.</video:description>
+      <video:content_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-03-das-naturrecht.mp4</video:content_loc>
+      <video:duration>62</video:duration>
+      <video:publication_date>2026-12-15T10:19:20Z</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/04.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-04.png</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-04-menschenrechte.jpg</video:thumbnail_loc>
+      <video:title>Menschenrechte: Das Versprechen an die Menschheit</video:title>
+      <video:description>Kapitel-Reel „Menschenrechte: Das Versprechen an die Menschheit“ zum Sachbuch Ein souveränes Geburtsrecht von Michael Rau. Menschenrechte, Grundrechte, Menschenwürde.</video:description>
+      <video:content_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-04-menschenrechte.mp4</video:content_loc>
+      <video:duration>60</video:duration>
+      <video:publication_date>2026-12-15T10:37:32Z</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/05.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-05.png</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-05-die-zukunft-beginnt-mit-uns.jpg</video:thumbnail_loc>
+      <video:title>Was wir in der Schule über unsere Freiheit lernen – und was nicht</video:title>
+      <video:description>Kapitel-Reel „Was wir in der Schule über unsere Freiheit lernen – und was nicht“ zum Sachbuch Ein souveränes Geburtsrecht von Michael Rau. Bildung, Menschenrechtsbildung, Finanzbildung.</video:description>
+      <video:content_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-05-die-zukunft-beginnt-mit-uns.mp4</video:content_loc>
+      <video:duration>53</video:duration>
+      <video:publication_date>2026-12-16T18:35:24Z</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/06.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-06.png</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-06-verantwortung-beginnt-bei-uns.jpg</video:thumbnail_loc>
+      <video:title>Der vergessene Souverän</video:title>
+      <video:description>Kapitel-Reel „Der vergessene Souverän“ zum Sachbuch Ein souveränes Geburtsrecht von Michael Rau. Volkssouveränität, Demokratie, Bürgerbeteiligung.</video:description>
+      <video:content_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-06-verantwortung-beginnt-bei-uns.mp4</video:content_loc>
+      <video:duration>69</video:duration>
+      <video:publication_date>2026-12-16T19:40:28Z</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/07.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-07.png</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-07-auch-du-schreibst-geschichte.jpg</video:thumbnail_loc>
+      <video:title>Die Entstehung von Herrschaft, Staaten und Gesetzen</video:title>
+      <video:description>Kapitel-Reel „Die Entstehung von Herrschaft, Staaten und Gesetzen“ zum Sachbuch Ein souveränes Geburtsrecht von Michael Rau. Staat und Herrschaft, Rechtsgeschichte, Rechtsstaat.</video:description>
+      <video:content_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-07-auch-du-schreibst-geschichte.mp4</video:content_loc>
+      <video:duration>63</video:duration>
+      <video:publication_date>2026-12-16T19:59:24Z</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/08.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-08.png</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-08-deine-geschichte-beginnt.jpg</video:thumbnail_loc>
+      <video:title>Die Geburt und ihre rechtliche Bedeutung</video:title>
+      <video:description>Kapitel-Reel „Die Geburt und ihre rechtliche Bedeutung“ zum Sachbuch Ein souveränes Geburtsrecht von Michael Rau. Geburtsurkunde, Geburtenregister, Personenstandsgesetz.</video:description>
+      <video:content_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-08-deine-geschichte-beginnt.mp4</video:content_loc>
+      <video:duration>67</video:duration>
+      <video:publication_date>2026-12-18T12:11:20Z</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/09.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-09.png</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-09-mehr-als-mein-name.jpg</video:thumbnail_loc>
+      <video:title>Der Mensch, die natürliche Person und die juristische Person</video:title>
+      <video:description>Kapitel-Reel „Der Mensch, die natürliche Person und die juristische Person“ zum Sachbuch Ein souveränes Geburtsrecht von Michael Rau. Natürliche Person, Juristische Person, Rechtsfähigkeit.</video:description>
+      <video:content_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-09-mehr-als-mein-name.mp4</video:content_loc>
+      <video:duration>67</video:duration>
+      <video:publication_date>2026-12-18T12:40:15Z</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/10.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-10.png</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-10-viele-wege-eine-zukunft.jpg</video:thumbnail_loc>
+      <video:title>Völkerrecht: Zwischen Souveränität und Verpflichtung</video:title>
+      <video:description>Kapitel-Reel „Völkerrecht: Zwischen Souveränität und Verpflichtung“ zum Sachbuch Ein souveränes Geburtsrecht von Michael Rau. Völkerrecht, Staatssouveränität, Grundgesetz.</video:description>
+      <video:content_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-10-viele-wege-eine-zukunft.mp4</video:content_loc>
+      <video:duration>77</video:duration>
+      <video:publication_date>2026-12-18T14:50:29Z</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/11.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-11.png</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-11-mit-wissen-als-kompass.jpg</video:thumbnail_loc>
+      <video:title>Seerecht und Handelsrecht</video:title>
+      <video:description>Kapitel-Reel „Seerecht und Handelsrecht“ zum Sachbuch Ein souveränes Geburtsrecht von Michael Rau. Seerecht, Handelsrecht, Konnossement.</video:description>
+      <video:content_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-11-mit-wissen-als-kompass.mp4</video:content_loc>
+      <video:duration>50</video:duration>
+      <video:publication_date>2026-12-20T07:56:41Z</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/12.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-12.png</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-12-der-wahre-wert.jpg</video:thumbnail_loc>
+      <video:title>Die Entstehung der Steuern: Vom Tribut zum modernen Steuerstaat</video:title>
+      <video:description>Kapitel-Reel „Die Entstehung der Steuern: Vom Tribut zum modernen Steuerstaat“ zum Sachbuch Ein souveränes Geburtsrecht von Michael Rau. Steuern, Abgabenordnung, Einkommensteuer.</video:description>
+      <video:content_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-12-der-wahre-wert.mp4</video:content_loc>
+      <video:duration>53</video:duration>
+      <video:publication_date>2026-12-20T08:14:58Z</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/13.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-13.png</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-13-ein-stueck-gelebtes-leben.jpg</video:thumbnail_loc>
+      <video:title>Wem gehört der Ertrag unserer Arbeit?</video:title>
+      <video:description>Kapitel-Reel „Wem gehört der Ertrag unserer Arbeit?“ zum Sachbuch Ein souveränes Geburtsrecht von Michael Rau. Arbeitsentgelt, Einkommensteuer, Sozialversicherung.</video:description>
+      <video:content_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-13-ein-stueck-gelebtes-leben.mp4</video:content_loc>
+      <video:duration>60</video:duration>
+      <video:publication_date>2026-12-20T08:32:50Z</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/14.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-14.png</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-14-das-leben-wartet-nicht.jpg</video:thumbnail_loc>
+      <video:title>Wem gehört meine Lebenszeit?</video:title>
+      <video:description>Kapitel-Reel „Wem gehört meine Lebenszeit?“ zum Sachbuch Ein souveränes Geburtsrecht von Michael Rau. Lebenszeit, Arbeitszeit, Ruhezeit.</video:description>
+      <video:content_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-14-das-leben-wartet-nicht.mp4</video:content_loc>
+      <video:duration>52</video:duration>
+      <video:publication_date>2026-12-20T08:51:18Z</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/15.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-15.png</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-15-wuerde-hat-keinen-preis.jpg</video:thumbnail_loc>
+      <video:title>Der Preis des Lebens</video:title>
+      <video:description>Kapitel-Reel „Der Preis des Lebens“ zum Sachbuch Ein souveränes Geburtsrecht von Michael Rau. Lebenshaltungskosten, Inflation, Kaufkraft.</video:description>
+      <video:content_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-15-wuerde-hat-keinen-preis.mp4</video:content_loc>
+      <video:duration>67</video:duration>
+      <video:publication_date>2026-12-20T09:10:00Z</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/16.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-16.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/17.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-17.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/18.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-18.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/19.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-19.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/20.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-20.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/21.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-21.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/22.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-22.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/23.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-23.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/24.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-24.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/25.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-25.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/26.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-26.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/27.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-27.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://souveraenes-geburtsrecht.de/kapitel/28.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-28.png</image:loc></image:image>
+  </url>
 </urlset>
