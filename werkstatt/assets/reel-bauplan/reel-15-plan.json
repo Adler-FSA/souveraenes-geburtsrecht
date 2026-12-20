@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "chapter": "15",
+  "chapter_title": "Der Preis des Lebens",
+  "song_title": "Würde hat keinen Preis",
+  "source_audio": "Würde hat keinen Preis.m4a",
+  "audio_sha256": "9df3ed0ba02e83daf0f31104615c76e18887c4f0bb408b0a0220f645ce39caaa",
+  "audio_duration_seconds": 67.4,
+  "source_timestamps": "embedded mov_text track: exact cue starts rounded to nearest 25fps video frame; final sung cue ends at 62.381 s; instrumental outro kept through end of the source audio.",
+  "fps": 25,
+  "width": 1080,
+  "height": 1920,
+  "reference": "freigegebener Reel-Bauplan 05–14; unveränderte Szenen- und Abschlussvorlage; Originalmotive aus der Werkstatt; 13 gesungene Textzeilen nach eingebetteten Zeitmarken.",
+  "song_authorization_date": "2026-12-20",
+  "approval_status": "Am 20.12.2026 durch den Autor freigegeben; Einbau in Werkstatt und Buchreise genehmigt.",
+  "music_production_rules": {
+    "author_instruction_date": "2026-12-20",
+    "from_chapter": "15",
+    "vocal_assignment": "ausschließlich weibliche Solostimme; kein Duett, kein Chor",
+    "requested_instrumentation": "Klavier und sanfte Trompete",
+    "requested_intro_seconds": "3–5 Sekunden instrumental, je nach Song",
+    "requested_outro": "kurzer instrumentaler Ausklang",
+    "actual_intro_seconds_from_embedded_cues": 9.372,
+    "last_sung_cue_end_seconds": 62.381,
+    "actual_outro_seconds_from_embedded_cues": 5.019,
+    "series_variation": "Stimmen, Instrumentierung, Tempo und musikalische Arrangements bewusst je Kapitel variieren. Solo Frau/Mann, Duett, Kinderchor, Erwachsenenchor und Kombinationen. Keine einseitige Wiederholung. Bei künftigen Songs Intro/Outro für individuell abgestimmte Übergänge vorsehen.",
+    "target_duration_seconds": 60,
+    "song_preservation": "Vollständige freigegebene Suno-Datei ungeändert in der Laufzeit übernehmen; nicht auf sechzig Sekunden kürzen."
+  },
+  "scenes": [
+    {
+      "start": 0,
+      "motif": "15",
+      "lines": [],
+      "reason": "Instrumentaler Einstieg mit Kapitelmotiv 15"
+    },
+    {
+      "start": 9.372,
+      "motif": "15",
+      "lines": [
+        "Ein warmes Heim, ein Stückchen Brot,"
+      ],
+      "source_lyric": "Ein warmes Heim, ein Stückchen Brot,",
+      "source_cue_end": 14.061,
+      "reason": "Kapitelmotiv: Zuhause, Nahrung und materieller Wohlstand auf der Waage"
+    },
+    {
+      "start": 14.061,
+      "motif": "27",
+      "lines": [
+        "ein Mensch, der da ist in der Not."
+      ],
+      "source_lyric": "ein Mensch, der da ist in der Not.",
+      "source_cue_end": 17.921,
+      "reason": "Gemeinschaft und gegenseitige Zuwendung"
+    },
+    {
+      "start": 17.921,
+      "motif": "07",
+      "lines": [
+        "Ein Kinderlachen, Zeit zu zweit,"
+      ],
+      "source_lyric": "Ein Kinderlachen, Zeit zu zweit,",
+      "source_cue_end": 21.849,
+      "reason": "Familienleben mit Kindern und gemeinsamer Zeit"
+    },
+    {
+      "start": 21.849,
+      "motif": "08",
+      "lines": [
+        "ein Leben mit Geborgenheit."
+      ],
+      "source_lyric": "ein Leben mit Geborgenheit.",
+      "source_cue_end": 25.765,
+      "reason": "Geschützter Lebensbeginn in der Wiege"
+    },
+    {
+      "start": 25.765,
+      "motif": "13",
+      "lines": [
+        "Wir tragen Lasten, geben viel,"
+      ],
+      "source_lyric": "Wir tragen Lasten, geben viel,",
+      "source_cue_end": 29.667,
+      "reason": "Handwerker als Symbol für tägliche Arbeit und Einsatz"
+    },
+    {
+      "start": 29.667,
+      "motif": "21",
+      "lines": [
+        "ein sichres Morgen ist das Ziel."
+      ],
+      "source_lyric": "ein sichres Morgen ist das Ziel.",
+      "source_cue_end": 33.622,
+      "reason": "Generationen blicken gemeinsam in die Zukunft"
+    },
+    {
+      "start": 33.622,
+      "motif": "16",
+      "lines": [
+        "Doch wenn der Lohn zum Leben fehlt,"
+      ],
+      "source_lyric": "Doch wenn der Lohn zum Leben fehlt,",
+      "source_cue_end": 37.503,
+      "reason": "Sorgen über Rechnungen und Lebensunterhalt"
+    },
+    {
+      "start": 37.503,
+      "motif": "15",
+      "lines": [
+        "wer fragt nach dem, was wirklich zählt?"
+      ],
+      "source_lyric": "wer fragt nach dem, was wirklich zählt?",
+      "source_cue_end": 42.655,
+      "reason": "Waage zwischen wirtschaftlichem Wohlstand und menschlichen Bedürfnissen"
+    },
+    {
+      "start": 42.655,
+      "motif": "24",
+      "lines": [
+        "Nicht Gold allein macht Leben reich,"
+      ],
+      "source_lyric": "Nicht Gold allein macht Leben reich,",
+      "source_cue_end": 47.324,
+      "reason": "Geld und Besitz neben dem Menschen, seinem Weg und seiner Freiheit"
+    },
+    {
+      "start": 47.324,
+      "motif": "04",
+      "lines": [
+        "an Würde sind wir alle gleich."
+      ],
+      "source_lyric": "an Würde sind wir alle gleich.",
+      "source_cue_end": 50.695,
+      "reason": "Menschen verschiedener Herkunft und Generationen unter einer Waage der Gleichheit"
+    },
+    {
+      "start": 50.695,
+      "motif": "15",
+      "lines": [
+        "Ein sichres Heim, ein Stück vom Glück,"
+      ],
+      "source_lyric": "Ein sichres Heim, ein Stück vom Glück,",
+      "source_cue_end": 55.057,
+      "reason": "Familie, Heim, Nahrung und Geborgenheit"
+    },
+    {
+      "start": 55.057,
+      "motif": "28",
+      "lines": [
+        "das gibt uns Lebensmut zurück."
+      ],
+      "source_lyric": "das gibt uns Lebensmut zurück.",
+      "source_cue_end": 60.1,
+      "reason": "Mensch mit geöffneten Armen blickt in den Horizont"
+    },
+    {
+      "start": 60.1,
+      "motif": "29",
+      "lines": [
+        "Würde hat keinen Preis."
+      ],
+      "source_lyric": "Würde hat keinen Preis.",
+      "source_cue_end": 62.381,
+      "reason": "Einheitlicher Buchcover-Abschluss mit QR-Code; kompletter instrumentaler Ausklang"
+    }
+  ],
+  "output_duration_seconds": 67.413,
+  "review_video_sha256": "f54a163d9fc3bbca318806a363ac2586a07328368192d2a76884e792e3aebdb6",
+  "video_bytes": 9492271,
+  "quality_checks": {
+    "video_frames": 1685,
+    "all_cue_transitions_verified": true,
+    "audio_full_decode_verified": true,
+    "audio_full_comparison_correlation": 0.999694,
+    "source_lyrics_exact": true,
+    "closing_card_seconds": 7.3
+  },
+  "reel_approval_date": "2026-12-20"
+}
