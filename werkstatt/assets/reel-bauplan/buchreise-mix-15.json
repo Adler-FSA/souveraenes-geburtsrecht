@@ -2,13 +2,14 @@
   "title": "Die musikalische Buchreise",
   "approval": {
     "date": "2026-12-18",
-    "scope": "Transition style approved 18 Dec 2026; author approved 14-track complete mix and authorized integration of unchanged Reel 13 on 20 Dec 2026. Previous twelve transitions retained. Two new transitions individually timed for listening review.",
+    "scope": "Transition style approved 18 Dec 2026. Author approved the 14-track complete mix and authorized integration of unchanged Reel 13 on 20 Dec 2026; author subsequently gave explicit approval of the 15-track complete mix including its 14 transitions on 20 Dec 2026.",
     "target_tracks": 30,
     "current_tracks": 15,
     "chapter_tracks": 13,
     "remaining_chapters": 15,
     "landingpage": "unchanged; publish highlight only after all 30 available and final approval",
-    "mix_review_status": "awaiting_author_listening_review"
+    "mix_review_status": "approved_by_author",
+    "mix_approval_date": "2026-12-20"
   },
   "render": {
     "width": 720,
@@ -268,7 +269,7 @@
       "to_track": "13 · Ein Stück gelebtes Leben",
       "duration_seconds": 0.75,
       "mix_start_seconds": 761.7083333333334,
-      "approval": "new_transition_for_listening_review",
+      "approval": "approved_by_author_2026-12-20",
       "timing_basis": "Reel 12 final 0.75 s decays from approximately -22 to -33 dB RMS. Reel 13 first 0.75 s is quiet instrumental (approximately -29 dB RMS), before first vocal cue at 0.921 s."
     },
     {
@@ -276,7 +277,7 @@
       "to_track": "Buchtrailer · Souveränität beginnt mit Wissen.",
       "duration_seconds": 0.5,
       "mix_start_seconds": 821.125,
-      "approval": "new_transition_for_listening_review",
+      "approval": "approved_by_author_2026-12-20",
       "timing_basis": "Reel 13 final 0.5 s decays from approximately -20 to -38 dB RMS; closing trailer first 0.5 s quiet (approximately -33 to -35 dB RMS). Short overlap preserves the more sustained preceding outro."
     }
   ],
@@ -356,6 +357,6 @@
     "video_full_decode": true,
     "chapter_markers_verified": 15,
     "video_frames": 21435,
-    "review_status": "awaiting_author_listening_review"
+    "review_status": "approved_by_author"
   }
 }
