@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "chapter": "12",
+  "chapter_title": "Die Entstehung der Steuern: Vom Tribut zum modernen Steuerstaat",
+  "song_title": "Der wahre Wert",
+  "source_audio": "Wissen.m4a",
+  "audio_sha256": "c60cda754dbb4a5bbb39c31f0f086bb990f6281deca7c62ba615ad76439b265e",
+  "audio_duration_seconds": 52.96,
+  "source_timestamps": "embedded mov_text track: exact cue starts rounded to nearest 25fps video frame; final subtitle ends at 53.679 s, after source audio, so the complete audio stream (52.960 s) determines the video duration. Closing card stays visible until audio ends.",
+  "fps": 25,
+  "width": 1080,
+  "height": 1920,
+  "reference": "freigegebener Reel-Bauplan 05–11; unveränderte Szenen- und Abschlussvorlage; Originalmotive aus der Werkstatt; 13 gesungene Textzeilen nach eingebetteten Zeitmarken.",
+  "song_approval_date": "2026-12-20",
+  "approval_status": "Am 20.12.2026 durch den Autor freigegeben – Einbau in Werkstatt und Buchreise",
+  "scenes": [
+    {
+      "start": 0,
+      "motif": "12",
+      "lines": [],
+      "reason": "Instrumentaler Einstieg mit Kapitelmotiv 12"
+    },
+    {
+      "start": 1.605,
+      "motif": "12",
+      "lines": [
+        "Vom alten Tribut aus Korn und Geld,"
+      ],
+      "source_lyric": "Vom alten Tribut aus Korn und Geld,",
+      "source_cue_end": 5.037,
+      "reason": "Historischer Handel, Getreide, Münzen und Waage"
+    },
+    {
+      "start": 5.037,
+      "motif": "12",
+      "lines": [
+        "bis zu den Steuern",
+        "der heutigen Welt."
+      ],
+      "source_lyric": "bis zu den Steuern der heutigen Welt.",
+      "source_cue_end": 8.275,
+      "reason": "Moderner Wirtschaftsalltag im selben Kapitelmotiv"
+    },
+    {
+      "start": 8.275,
+      "motif": "07",
+      "lines": [
+        "Die Zeiten ändern ihr Gesicht,"
+      ],
+      "source_lyric": "Die Zeiten ändern ihr Gesicht,",
+      "source_cue_end": 11.117,
+      "reason": "Historische Gesellschaft im Wandel"
+    },
+    {
+      "start": 11.117,
+      "motif": "23",
+      "lines": [
+        "doch die Frage nach",
+        "Gerechtigkeit nicht."
+      ],
+      "source_lyric": "doch die Frage nach Gerechtigkeit nicht.",
+      "source_cue_end": 15.075,
+      "reason": "Recht, Buch, Justitia und Waage"
+    },
+    {
+      "start": 15.075,
+      "motif": "27",
+      "lines": [
+        "Was wir gemeinsam heute tragen,"
+      ],
+      "source_lyric": "Was wir gemeinsam heute tragen,",
+      "source_cue_end": 18.498,
+      "reason": "Gemeinsame Verantwortung und Austausch"
+    },
+    {
+      "start": 18.498,
+      "motif": "16",
+      "lines": [
+        "verdient auch Antworten",
+        "auf Fragen."
+      ],
+      "source_lyric": "verdient auch Antworten auf Fragen.",
+      "source_cue_end": 21.773,
+      "reason": "Menschen prüfen Unterlagen und wirtschaftliche Verpflichtungen"
+    },
+    {
+      "start": 21.773,
+      "motif": "05",
+      "lines": [
+        "Vertrauen wächst,",
+        "wenn jeder versteht,"
+      ],
+      "source_lyric": "Vertrauen wächst, wenn jeder versteht,",
+      "source_cue_end": 25.151,
+      "reason": "Bildung, Wissen und Verstehen"
+    },
+    {
+      "start": 25.151,
+      "motif": "12",
+      "lines": [
+        "wohin der eigene Beitrag geht."
+      ],
+      "source_lyric": "wohin der eigene Beitrag geht.",
+      "source_cue_end": 28.182,
+      "reason": "Wirtschaftliche Zusammenhänge und Waage"
+    },
+    {
+      "start": 28.182,
+      "motif": "24",
+      "lines": [
+        "Der wahre Wert liegt nicht im Geld,"
+      ],
+      "source_lyric": "Der wahre Wert liegt nicht im Geld,",
+      "source_cue_end": 31.583,
+      "reason": "Mensch steht über Geld und Besitz"
+    },
+    {
+      "start": 31.583,
+      "motif": "27",
+      "lines": [
+        "sondern in dem,",
+        "was uns zusammenhält."
+      ],
+      "source_lyric": "sondern in dem, was uns zusammenhält.",
+      "source_cue_end": 34.748,
+      "reason": "Gemeinschaft im Dialog"
+    },
+    {
+      "start": 34.748,
+      "motif": "05",
+      "lines": [
+        "Wer Wissen und Vertrauen vereint,"
+      ],
+      "source_lyric": "Wer Wissen und Vertrauen vereint,",
+      "source_cue_end": 37.989,
+      "reason": "Wissen und Bildung durch gemeinsames Lernen"
+    },
+    {
+      "start": 37.989,
+      "motif": "28",
+      "lines": [
+        "sieht mehr als das,",
+        "was messbar scheint."
+      ],
+      "source_lyric": "sieht mehr als das, was messbar scheint.",
+      "source_cue_end": 44.981,
+      "reason": "Bewusste Freiheit und weiterer Horizont"
+    },
+    {
+      "start": 44.981,
+      "motif": "29",
+      "lines": [
+        "Wissen. Vertrauen.",
+        "Verantwortung."
+      ],
+      "source_lyric": "Wissen. Vertrauen. Verantwortung.",
+      "source_cue_end": 53.679,
+      "reason": "Einheitlicher Buchcover-Abschluss mit QR-Code"
+    }
+  ],
+  "output_duration_seconds": 52.973,
+  "review_video_sha256": "6212c4b6f49ba5cb9839e655676c08b31756eb85975ffbff4db615e0d863169c",
+  "video_bytes": 7859252,
+  "quality_checks": {
+    "video_frames": 1324,
+    "all_cue_transitions_verified": true,
+    "audio_full_decode_verified": true,
+    "audio_full_comparison_correlation": 0.999057,
+    "source_lyrics_exact": true,
+    "closing_card_seconds": 7.979
+  },
+  "approval_date": "2026-12-20"
+}
