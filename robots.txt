@@ -6,3 +6,5 @@ User-agent: OAI-SearchBot
 Allow: /
 
 Sitemap: https://souveraenes-geburtsrecht.de/sitemap.xml
+Sitemap: https://souveraenes-geburtsrecht.de/video-sitemap.xml
+Sitemap: https://souveraenes-geburtsrecht.de/image-sitemap.xml
