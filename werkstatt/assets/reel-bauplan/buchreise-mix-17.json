@@ -2,13 +2,14 @@
   "title": "Die musikalische Buchreise",
   "approval": {
     "date": "2026-12-18",
-    "scope": "Transition style approved 18 Dec 2026; author authorized integration of unchanged Reel 15 on 20 Dec 2026. Previous fourteen transition timings retained, including the still-unreviewed 13 → 14 transition. Two new transitions individually timed for listening review.",
+    "scope": "Transition style approved 18 Dec 2026; author authorized integration of unchanged Reel 15 on 20 Dec 2026. Author subsequently approved the 17-track complete mix and its 16 transitions on 20 Dec 2026. Prior transition timings retained; no alteration to original reels.",
     "target_tracks": 30,
     "current_tracks": 17,
     "chapter_tracks": 15,
     "remaining_chapters": 13,
     "landingpage": "unchanged; publish highlight only after all 30 available and final approval",
-    "mix_review_status": "awaiting_author_listening_review"
+    "mix_review_status": "approved_by_author",
+    "mix_approval_date": "2026-12-20"
   },
   "render": {
     "width": 720,
@@ -148,7 +149,7 @@
     {
       "title": "12 · Der wahre Wert",
       "path": "reels/kapitel-12-der-wahre-wert.mp4",
-      "duration_seconds": 53.0,
+      "duration_seconds": 53,
       "start_seconds": 709.4583333333334,
       "measured_lufs": -14.97,
       "gain_db": -0.33,
@@ -184,7 +185,7 @@
     {
       "title": "Buchtrailer · Souveränität beginnt mit Wissen.",
       "path": "reels/souveraenitaet-beginnt-mit-wissen.mp4",
-      "duration_seconds": 72.0,
+      "duration_seconds": 72,
       "start_seconds": 937.7916666666666,
       "measured_lufs": -16.09,
       "gain_db": 0.79,
@@ -276,7 +277,7 @@
     {
       "from_track": "11 · Mit Wissen als Kompass",
       "to_track": "12 · Der wahre Wert",
-      "duration_seconds": 1.0,
+      "duration_seconds": 1,
       "mix_start_seconds": 709.4583333333334,
       "approval": "approved_by_author_2026-12-20",
       "timing_basis": "Reel 11 final 1.0 s quiet decay (approximately -26 to -46 dB RMS). Reel 12 first second is instrumental and approximately -26 to -30 dB RMS; first vocal cue at 1.605 s."
@@ -294,15 +295,15 @@
       "to_track": "14 · Das Leben wartet nicht",
       "duration_seconds": 0.16666666666666666,
       "mix_start_seconds": 821.4583333333334,
-      "approval": "new_transition_for_listening_review",
+      "approval": "approved_by_author_2026-12-20",
       "timing_basis": "Reel 14 begins singing at 0.184 s. A four-frame (0.167 s) overlap with the quiet last fraction of Reel 13 ends before the first sung cue, preserving the opening words."
     },
     {
       "from_track": "14 · Das Leben wartet nicht",
       "to_track": "15 · Würde hat keinen Preis",
-      "duration_seconds": 2.0,
+      "duration_seconds": 2,
       "mix_start_seconds": 871.875,
-      "approval": "new_transition_for_listening_review",
+      "approval": "approved_by_author_2026-12-20",
       "timing_basis": "Reel 14 final 2.0 s decays from approximately -29 to -44 dB RMS. Reel 15 has 9.372 s of instrumental opening before its first lyric cue. A two-second crossover uses that instrumental introduction."
     },
     {
@@ -310,7 +311,7 @@
       "to_track": "Buchtrailer · Souveränität beginnt mit Wissen.",
       "duration_seconds": 1.5,
       "mix_start_seconds": 937.7916666666666,
-      "approval": "new_transition_for_listening_review",
+      "approval": "approved_by_author_2026-12-20",
       "timing_basis": "Reel 15 last sung cue ends at 62.381 s; the 5.019 s remaining source audio is the instrumental outro according to the embedded cues. The final 1.5 s decays from approximately -23 to -32 dB RMS while the closing trailer starts quietly."
     }
   ],
@@ -390,12 +391,12 @@
     "master_sha256": "0d7a51fb13bbb2ef5118df087ffe93b66850f50280aed06bea74036d1968e1bf"
   },
   "quality_checks": {
-    "prior_864s_audio_correlation": 1.0,
+    "prior_864s_audio_correlation": 1,
     "prior_video_samples_identical_before_cut": true,
     "video_full_decode": true,
     "chapter_markers_verified": 17,
     "video_frames": 24235,
-    "review_status": "awaiting_author_listening_review"
+    "review_status": "approved_by_author"
   },
   "previous_mix_review": {
     "path": "werkstatt/assets/reel-bauplan/buchreise-mix-16.json",
