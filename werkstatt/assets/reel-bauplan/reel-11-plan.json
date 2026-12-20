@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "chapter": "11",
+  "chapter_title": "Seerecht und Handelsrecht",
+  "song_title": "Mit Wissen als Kompass",
+  "source_audio": "Mit Wissen als Kompass.m4a",
+  "audio_sha256": "007f2a102f17dc39b970e16facef535ee721877de9b1b4f111da34b6bbff0d0e",
+  "audio_duration_seconds": 49.6,
+  "source_timestamps": "embedded mov_text track: exact cue starts rounded to nearest 25fps video frame; final card remains until complete source audio ends.",
+  "fps": 25,
+  "width": 1080,
+  "height": 1920,
+  "reference": "freigegebener Reel-Bauplan 05–10; unveränderte Szenen- und Abschlussvorlage; Originalmotive aus der Werkstatt; 13 gesungene Textzeilen nach eingebetteten Zeitmarken.",
+  "song_approval_date": "2026-12-20",
+  "approval_status": "Am 20.12.2026 durch den Autor freigegeben – Einbau in Werkstatt und Buchreise",
+  "scenes": [
+    {
+      "start": 0,
+      "motif": "11",
+      "lines": [],
+      "reason": "Instrumentaler Einstieg mit Kapitelmotiv 11"
+    },
+    {
+      "start": 3.059,
+      "motif": "11",
+      "lines": [
+        "Einst zogen Schiffe übers Meer,"
+      ],
+      "source_lyric": "Einst zogen Schiffe übers Meer,",
+      "source_cue_end": 5.95,
+      "reason": "Segelschiff auf dem Meer"
+    },
+    {
+      "start": 5.95,
+      "motif": "11",
+      "lines": [
+        "trugen Waren hin und her."
+      ],
+      "source_lyric": "trugen Waren hin und her.",
+      "source_cue_end": 8.372,
+      "reason": "Segelschiff und historischer Hafen"
+    },
+    {
+      "start": 8.372,
+      "motif": "10",
+      "lines": [
+        "Aus vielen Wegen, Land für Land,"
+      ],
+      "source_lyric": "Aus vielen Wegen, Land für Land,",
+      "source_cue_end": 10.986,
+      "reason": "Globus und unterschiedliche Länder"
+    },
+    {
+      "start": 10.986,
+      "motif": "10",
+      "lines": [
+        "entstand ein Netz, das uns verband."
+      ],
+      "source_lyric": "entstand ein Netz, das uns verband.",
+      "source_cue_end": 13.738,
+      "reason": "Zusammenkunft am Globus"
+    },
+    {
+      "start": 13.738,
+      "motif": "07",
+      "lines": [
+        "Was einst auf fernen Wegen begann,"
+      ],
+      "source_lyric": "Was einst auf fernen Wegen begann,",
+      "source_cue_end": 16.368,
+      "reason": "Historische Gesellschaft und Wege"
+    },
+    {
+      "start": 16.368,
+      "motif": "27",
+      "lines": [
+        "geht uns auch heute alle an."
+      ],
+      "source_lyric": "geht uns auch heute alle an.",
+      "source_cue_end": 19.535,
+      "reason": "Gemeinschaft und gemeinsame Verantwortung"
+    },
+    {
+      "start": 19.535,
+      "motif": "23",
+      "lines": [
+        "Wer Regeln und Geschichte kennt,"
+      ],
+      "source_lyric": "Wer Regeln und Geschichte kennt,",
+      "source_cue_end": 22.278,
+      "reason": "Buch, Gericht und Waage"
+    },
+    {
+      "start": 22.278,
+      "motif": "10",
+      "lines": [
+        "versteht, was uns verbindet",
+        "und trennt."
+      ],
+      "source_lyric": "versteht, was uns verbindet und trennt.",
+      "source_cue_end": 26.928,
+      "reason": "Unterschiedliche Kulturen am gemeinsamen Tisch"
+    },
+    {
+      "start": 26.928,
+      "motif": "28",
+      "lines": [
+        "Mit Wissen als Kompass",
+        "geh ich voran,"
+      ],
+      "source_lyric": "Mit Wissen als Kompass geh ich voran,",
+      "source_cue_end": 29.609,
+      "reason": "Mensch mit Kompass und Globus"
+    },
+    {
+      "start": 29.609,
+      "motif": "05",
+      "lines": [
+        "weil ich die Welt besser",
+        "verstehen kann."
+      ],
+      "source_lyric": "weil ich die Welt besser verstehen kann.",
+      "source_cue_end": 32.44,
+      "reason": "Bildung und Erkenntnis"
+    },
+    {
+      "start": 32.44,
+      "motif": "28",
+      "lines": [
+        "Wer die Zusammenhänge versteht,"
+      ],
+      "source_lyric": "Wer die Zusammenhänge versteht,",
+      "source_cue_end": 34.867,
+      "reason": "Globus, Kompass und weiter Horizont"
+    },
+    {
+      "start": 34.867,
+      "motif": "02",
+      "lines": [
+        "entscheidet bewusst,",
+        "wohin er geht."
+      ],
+      "source_lyric": "entscheidet bewusst, wohin er geht.",
+      "source_cue_end": 41.036,
+      "reason": "Mensch am offenen Tor, eigener Weg"
+    },
+    {
+      "start": 41.036,
+      "motif": "29",
+      "lines": [
+        "Erkennen. Verstehen.",
+        "Bewusst handeln."
+      ],
+      "source_lyric": "Erkennen. Verstehen. Bewusst handeln.",
+      "source_cue_end": 49.25,
+      "reason": "Einheitlicher Buchcover-Abschluss mit QR-Code"
+    }
+  ],
+  "output_duration_seconds": 49.613,
+  "review_video_sha256": "ac8d49334a916d92c900c010a894019eb1586975a4d8160143ffcd3ed1137500",
+  "video_bytes": 7122900,
+  "quality_checks": {
+    "video_frames": 1240,
+    "all_cue_transitions_verified": true,
+    "audio_full_decode_verified": true,
+    "audio_full_comparison_correlation": 0.998715,
+    "source_lyrics_exact": true,
+    "closing_card_seconds": 8.564
+  },
+  "approval_date": "2026-12-20"
+}
