@@ -2,13 +2,14 @@
   "title": "Die musikalische Buchreise",
   "approval": {
     "date": "2026-12-18",
-    "scope": "Transition style approved 18 Dec 2026; author authorized integration of unchanged Reel 11 on 20 Dec 2026. Previous ten transitions retained, including 09 → 10 pending listening review. Two new transitions individually timed for listening review.",
+    "scope": "Transition style approved 18 Dec 2026. Author authorized integration of unchanged Reel 11 on 20 Dec 2026 and subsequently approved the published 13-track complete mix, including its 12 transitions, on 20 Dec 2026.",
     "target_tracks": 30,
     "current_tracks": 13,
     "chapter_tracks": 11,
     "remaining_chapters": 17,
     "landingpage": "unchanged; publish highlight only after all 30 available and final approval",
-    "mix_review_status": "awaiting_author_listening_review"
+    "mix_review_status": "approved_by_author",
+    "mix_approval_date": "2026-12-20"
   },
   "render": {
     "width": 720,
@@ -226,7 +227,7 @@
       "to_track": "10 · Viele Wege, eine Zukunft",
       "duration_seconds": 1.25,
       "mix_start_seconds": 585.5,
-      "approval": "new_transition_for_listening_review",
+      "approval": "approved_by_author_2026-12-20",
       "timing_basis": "Fade begins at 66.000 s, in the quiet final decay of Reel 09 (last 1.25 s approximately -28 to -34 dB RMS in 0.25 s windows). Reel 10 begins quietly and first vocals are at 10.192 s."
     },
     {
@@ -234,7 +235,7 @@
       "to_track": "11 · Mit Wissen als Kompass",
       "duration_seconds": 1.5,
       "mix_start_seconds": 660.8333333333334,
-      "approval": "new_transition_for_listening_review",
+      "approval": "approved_by_author_2026-12-20",
       "timing_basis": "Reel 10 final 1.5 s quiet decay (approximately -20 to -53 dB RMS). Reel 11 instrumental opening; first vocal cue at 3.059 s."
     },
     {
@@ -242,7 +243,7 @@
       "to_track": "Buchtrailer · Souveränität beginnt mit Wissen.",
       "duration_seconds": 1.0,
       "mix_start_seconds": 709.4583333333334,
-      "approval": "new_transition_for_listening_review",
+      "approval": "approved_by_author_2026-12-20",
       "timing_basis": "Reel 11 final 1.0 s decays from approximately -26 to -46 dB RMS. Closing trailer first second approximately -31 to -35 dB RMS."
     }
   ],
@@ -316,6 +317,6 @@
     "video_full_decode": true,
     "chapter_markers_verified": 13,
     "video_frames": 18755,
-    "review_status": "awaiting_author_listening_review"
+    "review_status": "approved_by_author"
   }
 }
