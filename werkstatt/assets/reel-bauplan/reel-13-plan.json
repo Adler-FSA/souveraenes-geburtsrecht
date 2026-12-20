@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "chapter": "13",
+  "chapter_title": "Wem gehört der Ertrag unserer Arbeit?",
+  "song_title": "Ein Stück gelebtes Leben",
+  "source_audio": "Hinter jedem Euro.m4a",
+  "audio_sha256": "bdd6b7356ad1c24d6db0ead29e84810f19d423ce3ca8f59978bb6005023394aa",
+  "audio_duration_seconds": 59.88,
+  "source_timestamps": "embedded mov_text track: exact cue starts rounded to nearest 25fps video frame; final subtitle ends at 62.019 s, after source audio, so the complete audio stream (59.880 s) determines the video duration. Closing card stays visible until audio ends.",
+  "fps": 25,
+  "width": 1080,
+  "height": 1920,
+  "reference": "freigegebener Reel-Bauplan 05–12; unveränderte Szenen- und Abschlussvorlage; Originalmotive aus der Werkstatt; 13 gesungene Textzeilen nach eingebetteten Zeitmarken.",
+  "song_approval_date": "2026-12-20",
+  "approval_status": "Am 20.12.2026 durch den Autor freigegeben – Einbau in Werkstatt und Buchreise",
+  "scenes": [
+    {
+      "start": 0,
+      "motif": "13",
+      "lines": [],
+      "reason": "Instrumentaler Einstieg mit Kapitelmotiv 13"
+    },
+    {
+      "start": 0.921,
+      "motif": "07",
+      "lines": [
+        "Noch ehe der Morgen",
+        "die Welt erhellt,"
+      ],
+      "source_lyric": "Noch ehe der Morgen die Welt erhellt,",
+      "source_cue_end": 4.685,
+      "reason": "Sonnenlicht über Landschaft und arbeitenden Menschen"
+    },
+    {
+      "start": 4.685,
+      "motif": "13",
+      "lines": [
+        "geh ich zur Arbeit,",
+        "verdiene mein Geld."
+      ],
+      "source_lyric": "geh ich zur Arbeit, verdiene mein Geld.",
+      "source_cue_end": 8.341,
+      "reason": "Handwerker, Werkbank und Münzen"
+    },
+    {
+      "start": 8.341,
+      "motif": "13",
+      "lines": [
+        "Mit meinen Händen,",
+        "mit all meiner Kraft,"
+      ],
+      "source_lyric": "Mit meinen Händen, mit all meiner Kraft,",
+      "source_cue_end": 11.885,
+      "reason": "Handwerker und Werkzeuge"
+    },
+    {
+      "start": 11.885,
+      "motif": "07",
+      "lines": [
+        "hab ich schon vieles",
+        "für andre geschafft."
+      ],
+      "source_lyric": "hab ich schon vieles für andre geschafft.",
+      "source_cue_end": 15.59,
+      "reason": "Menschen erschaffen und gestalten ihre gemeinsame Welt"
+    },
+    {
+      "start": 15.59,
+      "motif": "15",
+      "lines": [
+        "Kein Lohn erzählt,",
+        "was dahintersteht,"
+      ],
+      "source_lyric": "Kein Lohn erzählt, was dahintersteht,",
+      "source_cue_end": 19.024,
+      "reason": "Waage zwischen Münzen und Familie"
+    },
+    {
+      "start": 19.024,
+      "motif": "14",
+      "lines": [
+        "wie viel von der Zeit dabei vergeht."
+      ],
+      "source_lyric": "wie viel von der Zeit dabei vergeht.",
+      "source_cue_end": 22.676,
+      "reason": "Sanduhr und verrinnende Lebenszeit"
+    },
+    {
+      "start": 22.676,
+      "motif": "27",
+      "lines": [
+        "Wie oft bleibt ein Abend",
+        "mit Freunden aus,"
+      ],
+      "source_lyric": "Wie oft bleibt ein Abend mit Freunden aus,",
+      "source_cue_end": 26.262,
+      "reason": "Gemeinsamer Tisch und menschliche Begegnung"
+    },
+    {
+      "start": 26.262,
+      "motif": "16",
+      "lines": [
+        "wie oft fehlt ein Mensch",
+        "am Tisch zu Haus."
+      ],
+      "source_lyric": "wie oft fehlt ein Mensch am Tisch zu Haus.",
+      "source_cue_end": 33.721,
+      "reason": "Menschen am häuslichen Tisch, wirtschaftliche Belastung"
+    },
+    {
+      "start": 33.721,
+      "motif": "13",
+      "lines": [
+        "Hinter jedem verdienten Euro"
+      ],
+      "source_lyric": "Hinter jedem verdienten Euro",
+      "source_cue_end": 37.184,
+      "reason": "Handwerker und Waage als Leitmotiv"
+    },
+    {
+      "start": 37.184,
+      "motif": "21",
+      "lines": [
+        "steht ein Stück gelebtes Leben."
+      ],
+      "source_lyric": "steht ein Stück gelebtes Leben.",
+      "source_cue_end": 41.332,
+      "reason": "Familie und generationsübergreifende Lebensperspektive"
+    },
+    {
+      "start": 41.332,
+      "motif": "24",
+      "lines": [
+        "Kein Reichtum kann uns all die Zeit,"
+      ],
+      "source_lyric": "Kein Reichtum kann uns all die Zeit,",
+      "source_cue_end": 44.826,
+      "reason": "Geld, Besitz und Freiheit"
+    },
+    {
+      "start": 44.826,
+      "motif": "14",
+      "lines": [
+        "die einst verging,",
+        "noch einmal geben."
+      ],
+      "source_lyric": "die einst verging, noch einmal geben.",
+      "source_cue_end": 52.019,
+      "reason": "Sanduhr und unwiederbringlich vergehende Zeit"
+    },
+    {
+      "start": 52.019,
+      "motif": "29",
+      "lines": [
+        "Achte den Menschen",
+        "hinter der Arbeit."
+      ],
+      "source_lyric": "Achte den Menschen hinter der Arbeit.",
+      "source_cue_end": 62.019,
+      "reason": "Einheitlicher Buchcover-Abschluss mit QR-Code"
+    }
+  ],
+  "output_duration_seconds": 59.893,
+  "review_video_sha256": "6539f6b9a0e2eed4347ebe63b6b565fd5dff6b8c72f01f74cec8bb1fe3a247b7",
+  "video_bytes": 8757222,
+  "quality_checks": {
+    "video_frames": 1497,
+    "all_cue_transitions_verified": true,
+    "audio_full_decode_verified": true,
+    "audio_full_comparison_correlation": 0.999342,
+    "source_lyrics_exact": true,
+    "closing_card_seconds": 7.861
+  },
+  "approval_date": "2026-12-20"
+}
