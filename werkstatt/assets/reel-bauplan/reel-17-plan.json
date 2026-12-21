@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "chapter": "17",
+  "chapter_title": "Eigentum, Geld und die Macht über unseren Zugang",
+  "song_title": "Der Schlüssel ist Wissen",
+  "source_audio": "Besitz allein bedeutet nicht (Remastered).m4a",
+  "audio_sha256": "494375839cf721bc4d68ffccdd5484753711c5a7fddd2bb9cd9fcfbbeaafd5ee",
+  "audio_duration_seconds": 75.0,
+  "source_timestamps": "embedded mov_text track: exact 12 lyric cue starts rounded to nearest 25fps video frame; final sung cue ends at 66.768 s; complete source audio retained through 75.000 s.",
+  "fps": 25,
+  "width": 1080,
+  "height": 1920,
+  "reference": "freigegebener Reel-Bauplan 05–16; unveränderte Szenen- und Abschlussvorlage; Originalmotive aus der Werkstatt; 12 gesungene Textzeilen nach eingebetteten Zeitmarken.",
+  "song_authorization_date": "2026-12-21",
+  "approval_status": "Vom Autor am 21.12.2026 zum Einbau freigegeben.",
+  "music_production_rules": {
+    "author_instruction_date": "2026-12-21",
+    "vocal_assignment": "Männliche Solostimme (Bariton), kein Chor",
+    "requested_instrumentation": "Klarinette, gezupfte Streicher, dezentes Schlagzeug",
+    "actual_intro_seconds_from_embedded_cues": 11.537,
+    "last_sung_cue_end_seconds": 66.768,
+    "actual_outro_seconds_from_embedded_cues": 8.232,
+    "target_duration_seconds": 60,
+    "future_intro_target_seconds": {
+      "min": 4,
+      "max": 7,
+      "effective_from_chapter": "18",
+      "author_instruction": "Reel 16 und 17 trotz längerem Intro vollständig erhalten. Ab Reel 18 kurze instrumentale Intros von 4 bis 7 Sekunden anstreben, keine 13 bis 15 Sekunden."
+    },
+    "song_preservation": "Vollständige freigegebene Suno-Datei ungeändert in der Laufzeit übernehmen; nicht kürzen."
+  },
+  "scenes": [
+    {
+      "start": 0,
+      "motif": "17",
+      "lines": [],
+      "reason": "Instrumentaler Einstieg mit Original-Kapitelmotiv 17."
+    },
+    {
+      "start": 11.537,
+      "motif": "13",
+      "lines": [
+        "Wir arbeiten, sparen Jahr für Jahr,"
+      ],
+      "source_lyric": "Wir arbeiten, sparen Jahr für Jahr,",
+      "source_cue_end": 16.784,
+      "reason": "Der Handwerker steht für Arbeit, Sparen und den Wert der eigenen Leistung."
+    },
+    {
+      "start": 16.784,
+      "motif": "21",
+      "lines": [
+        "ein kleines Stück Zukunft",
+        "wird endlich wahr."
+      ],
+      "source_lyric": "ein kleines Stück Zukunft wird endlich wahr.",
+      "source_cue_end": 22.076,
+      "reason": "Eltern und Kind blicken auf die Zukunft."
+    },
+    {
+      "start": 22.076,
+      "motif": "15",
+      "lines": [
+        "Wir bauen ein Heim, wir legen zurück,"
+      ],
+      "source_lyric": "Wir bauen ein Heim, wir legen zurück,",
+      "source_cue_end": 27.415,
+      "reason": "Haus, Vermögen und Waage als Sinnbild für materielle Sicherheit."
+    },
+    {
+      "start": 27.415,
+      "motif": "07",
+      "lines": [
+        "für unsere Familie,",
+        "für Sicherheit und Glück."
+      ],
+      "source_lyric": "für unsere Familie, für Sicherheit und Glück.",
+      "source_cue_end": 33.988,
+      "reason": "Familie und gemeinschaftliches Leben im Dorf."
+    },
+    {
+      "start": 33.988,
+      "motif": "25",
+      "lines": [
+        "Wir nutzen Systeme, auf die man vertraut,"
+      ],
+      "source_lyric": "Wir nutzen Systeme, auf die man vertraut,",
+      "source_cue_end": 39.3,
+      "reason": "Digitale Systeme, Zugänge und Schlüssel."
+    },
+    {
+      "start": 39.3,
+      "motif": "17",
+      "lines": [
+        "doch selten wird hinter die Türen geschaut."
+      ],
+      "source_lyric": "doch selten wird hinter die Türen geschaut.",
+      "source_cue_end": 44.514,
+      "reason": "Kapitelmotiv mit drei verschlossenen Türen."
+    },
+    {
+      "start": 44.514,
+      "motif": "17",
+      "lines": [
+        "Erst wenn uns der Zugang plötzlich fehlt,"
+      ],
+      "source_lyric": "Erst wenn uns der Zugang plötzlich fehlt,",
+      "source_cue_end": 49.414,
+      "reason": "Verschlossene Zugänge zu Institutionen, Geld und Eigentum."
+    },
+    {
+      "start": 49.414,
+      "motif": "15",
+      "lines": [
+        "erkennen wir, was außer Besitz noch zählt."
+      ],
+      "source_lyric": "erkennen wir, was außer Besitz noch zählt.",
+      "source_cue_end": 54.598,
+      "reason": "Geld und Besitz im Verhältnis zu Familie und Lebensqualität."
+    },
+    {
+      "start": 54.598,
+      "motif": "24",
+      "lines": [
+        "Besitz allein bedeutet nicht,"
+      ],
+      "source_lyric": "Besitz allein bedeutet nicht,",
+      "source_cue_end": 57.291,
+      "reason": "Finanzielles Vermögen und symbolische Ketten."
+    },
+    {
+      "start": 57.291,
+      "motif": "24",
+      "lines": [
+        "dass jede Abhängigkeit zerbricht."
+      ],
+      "source_lyric": "dass jede Abhängigkeit zerbricht.",
+      "source_cue_end": 60.039,
+      "reason": "Ketten als Bild für die Frage nach Abhängigkeit."
+    },
+    {
+      "start": 60.039,
+      "motif": "23",
+      "lines": [
+        "Wer die Zusammenhänge versteht,"
+      ],
+      "source_lyric": "Wer die Zusammenhänge versteht,",
+      "source_cue_end": 62.748,
+      "reason": "Das aufgeschlagene Buch symbolisiert Wissen und Verständnis."
+    },
+    {
+      "start": 62.748,
+      "motif": "02",
+      "lines": [
+        "entscheidet bewusst, welchen Weg er geht."
+      ],
+      "source_lyric": "entscheidet bewusst, welchen Weg er geht.",
+      "source_cue_end": 66.768,
+      "reason": "Das offene Tor und der Weg in die Landschaft stehen für bewusste Entscheidungen."
+    },
+    {
+      "start": 66.768,
+      "motif": "29",
+      "lines": [
+        "Wer Zusammenhänge versteht, kann",
+        "bewusster über seine Zukunft entscheiden."
+      ],
+      "reason": "Einheitliche freigegebene Abschlussvorlage mit Buchcover und QR-Code; exakter Schlusssatz der Kampagne 17, kein zusätzlicher gesungener Text."
+    }
+  ],
+  "output_duration_seconds": 75.013,
+  "review_video_sha256": "0044aae58764accc5674597bcc9c6bdc523ec842d68ba2a0041da9f6896aed49",
+  "video_bytes": 9595387,
+  "quality_checks": {
+    "video_frames": 1875,
+    "all_cue_transitions_verified": true,
+    "audio_full_decode_verified": true,
+    "audio_full_comparison_correlation": 0.999255,
+    "source_lyrics_exact": true,
+    "closing_card_seconds": 8.232
+  },
+  "reel_approval_date": "2026-12-21"
+}
