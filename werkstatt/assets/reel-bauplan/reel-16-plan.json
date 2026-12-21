@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "chapter": "16",
+  "chapter_title": "Wenn das Vertrauen schwindet",
+  "song_title": "Verstehen statt vermuten",
+  "source_audio": "Verstehen statt vermuten (Remastered).m4a",
+  "audio_sha256": "a78421d1d10df3456c19ad3744f6350a7c641188659e3818bcb2b03982527902",
+  "audio_duration_seconds": 79.96,
+  "source_timestamps": "embedded mov_text track: exact cue starts rounded to nearest 25fps video frame; final sung cue ends at 70.270 s; instrumental outro kept through end of the source audio.",
+  "fps": 25,
+  "width": 1080,
+  "height": 1920,
+  "reference": "freigegebener Reel-Bauplan 05–15; unveränderte Szenen- und Abschlussvorlage; Originalmotive aus der Werkstatt; 14 gesungene Textzeilen nach eingebetteten Zeitmarken.",
+  "song_authorization_date": "2026-12-21",
+  "approval_status": "Am 21.12.2026 durch den Autor freigegeben; Einbau in Werkstatt, Kapitelseite und Buchreise genehmigt.",
+  "music_production_rules": {
+    "author_instruction_date": "2026-12-21",
+    "vocal_assignment": "Mann und Frau im Duett, wechselnde Solostrophen und gemeinsamer Refrain; kein Chor",
+    "requested_instrumentation": "Akustikgitarre, Cello, leichte Percussion",
+    "actual_intro_seconds_from_embedded_cues": 13.478,
+    "last_sung_cue_end_seconds": 70.27,
+    "actual_outro_seconds_from_embedded_cues": 9.69,
+    "target_duration_seconds": 60,
+    "song_preservation": "Vollständige freigegebene Suno-Datei ungeändert in der Laufzeit übernehmen; nicht kürzen."
+  },
+  "scenes": [
+    {
+      "start": 0,
+      "motif": "16",
+      "lines": [],
+      "reason": "Instrumentaler Einstieg mit Kapitelmotiv 16"
+    },
+    {
+      "start": 13.478,
+      "motif": "16",
+      "lines": [
+        "Ein neuer Bescheid,",
+        "ein neuer Beschluss,"
+      ],
+      "source_lyric": "Ein neuer Bescheid, ein neuer Beschluss,",
+      "source_cue_end": 17.753,
+      "reason": "Kapitelmotiv: das Paar liest einen Bescheid am Küchentisch."
+    },
+    {
+      "start": 17.753,
+      "motif": "09",
+      "lines": [
+        "doch oft bleibt unklar,",
+        "warum das so sein muss."
+      ],
+      "source_lyric": "doch oft bleibt unklar, warum das so sein muss.",
+      "source_cue_end": 21.659,
+      "reason": "Mensch, amtliches Dokument und Institution – die Bedeutung nachvollziehen."
+    },
+    {
+      "start": 21.659,
+      "motif": "06",
+      "lines": [
+        "Wer Entscheidungen für Menschen trifft,"
+      ],
+      "source_lyric": "Wer Entscheidungen für Menschen trifft,",
+      "source_cue_end": 25.654,
+      "reason": "Macht, öffentliche Verantwortung und Entscheidungen."
+    },
+    {
+      "start": 25.654,
+      "motif": "05",
+      "lines": [
+        "braucht klare Worte, nicht nur Schrift."
+      ],
+      "source_lyric": "braucht klare Worte, nicht nur Schrift.",
+      "source_cue_end": 29.918,
+      "reason": "Wissen und verständliche Vermittlung durch Bildung."
+    },
+    {
+      "start": 29.918,
+      "motif": "16",
+      "lines": [
+        "Wenn eine Antwort",
+        "auf sich warten lässt,"
+      ],
+      "source_lyric": "Wenn eine Antwort auf sich warten lässt,",
+      "source_cue_end": 34.371,
+      "reason": "Offene Fragen und Sorgen des Paares."
+    },
+    {
+      "start": 34.371,
+      "motif": "16",
+      "lines": [
+        "setzt sich langsam das Misstrauen fest."
+      ],
+      "source_lyric": "setzt sich langsam das Misstrauen fest.",
+      "source_cue_end": 38.923,
+      "reason": "Unsicherheit und wachsende Zweifel im Alltag."
+    },
+    {
+      "start": 38.923,
+      "motif": "17",
+      "lines": [
+        "Aus Misstrauen kann Ablehnung entstehn,"
+      ],
+      "source_lyric": "Aus Misstrauen kann Ablehnung entstehn,",
+      "source_cue_end": 42.707,
+      "reason": "Verschlossene Wege und verschlossene Zugänge als Symbol für Distanz."
+    },
+    {
+      "start": 42.707,
+      "motif": "02",
+      "lines": [
+        "bis Menschen ihren Platz im Ganzen",
+        "nicht mehr sehn."
+      ],
+      "source_lyric": "bis Menschen ihren Platz im Ganzen nicht mehr sehn.",
+      "source_cue_end": 48.009,
+      "reason": "Ein einzelner Mensch am Tor: Verlust des Gefühls von Zugehörigkeit."
+    },
+    {
+      "start": 48.009,
+      "motif": "04",
+      "lines": [
+        "Nicht blind vertrauen,",
+        "nicht allem misstrauen,"
+      ],
+      "source_lyric": "Nicht blind vertrauen, nicht allem misstrauen,",
+      "source_cue_end": 51.692,
+      "reason": "Waage als Symbol für abgewogenes Urteil und Würde."
+    },
+    {
+      "start": 51.692,
+      "motif": "05",
+      "lines": [
+        "auf Wissen und eigene Erkenntnis bauen."
+      ],
+      "source_lyric": "auf Wissen und eigene Erkenntnis bauen.",
+      "source_cue_end": 55.927,
+      "reason": "Bildung und eigenständiges Denken."
+    },
+    {
+      "start": 55.927,
+      "motif": "10",
+      "lines": [
+        "Wer fragt und die Zusammenhänge versteht,"
+      ],
+      "source_lyric": "Wer fragt und die Zusammenhänge versteht,",
+      "source_cue_end": 60.356,
+      "reason": "Gemeinsames Gespräch und Verständigung über unterschiedliche Perspektiven."
+    },
+    {
+      "start": 60.356,
+      "motif": "27",
+      "lines": [
+        "erkennt, wie neues Vertrauen entsteht."
+      ],
+      "source_lyric": "erkennt, wie neues Vertrauen entsteht.",
+      "source_cue_end": 64.391,
+      "reason": "Eine Gemeinschaft im offenen Austausch."
+    },
+    {
+      "start": 64.391,
+      "motif": "29",
+      "lines": [
+        "Verstehen statt vermuten."
+      ],
+      "source_lyric": "Verstehen statt vermuten.",
+      "source_cue_end": 67.874,
+      "reason": "Freigegebener Buchcover-Abschluss mit QR-Code; erste Schlusszeile.",
+      "closing_layout": "two_lines"
+    },
+    {
+      "start": 67.874,
+      "motif": "29",
+      "lines": [
+        "Verstehen statt vermuten.",
+        "Erkenntnis statt Misstrauen."
+      ],
+      "source_lyric": "Erkenntnis statt Misstrauen.",
+      "source_cue_end": 70.27,
+      "reason": "Zweite Schlusszeile ergänzt die erste; vollständiger instrumentaler Ausklang.",
+      "display_mode": "add_second_line_to_closing_card"
+    }
+  ],
+  "output_duration_seconds": 79.973,
+  "review_video_sha256": "65120f66278fd8fe28169fa019b26688339a8e5d5989295ea9d5f43ef4b8d2ae",
+  "video_bytes": 8984934,
+  "quality_checks": {
+    "video_frames": 1999,
+    "all_cue_transitions_verified": true,
+    "audio_full_decode_verified": true,
+    "audio_full_comparison_correlation": 0.999364,
+    "source_lyrics_exact": true,
+    "closing_card_seconds": 15.569
+  },
+  "reel_approval_date": "2026-12-21"
+}
