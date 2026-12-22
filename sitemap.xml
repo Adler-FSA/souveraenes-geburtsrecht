@@ -278,8 +278,16 @@
   </url>
   <url>
     <loc>https://souveraenes-geburtsrecht.de/kapitel/19.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-19.png</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-19-meine-wuerde-bleibt.jpg</video:thumbnail_loc>
+      <video:title>Selbstbestimmung über den eigenen Körper und das eigene Leben</video:title>
+      <video:description>Kapitel-Reel „Selbstbestimmung über den eigenen Körper und das eigene Leben“ zum Sachbuch Ein souveränes Geburtsrecht von Michael Rau. Song: Meine Würde bleibt. Menschenwürde, Unterstützung, körperliche Selbstbestimmung.</video:description>
+      <video:content_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-19-meine-wuerde-bleibt.mp4</video:content_loc>
+      <video:duration>79</video:duration>
+      <video:publication_date>2026-12-22</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://souveraenes-geburtsrecht.de/kapitel/20.html</loc>
