@@ -291,8 +291,16 @@
   </url>
   <url>
     <loc>https://souveraenes-geburtsrecht.de/kapitel/20.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <image:image><image:loc>https://souveraenes-geburtsrecht.de/werkstatt/assets/illustrationen/kapitel-20.png</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-20-raum-fuer-beides.jpg</video:thumbnail_loc>
+      <video:title>Zwischen Schutz und Bevormundung</video:title>
+      <video:description>Kapitel-Reel „Zwischen Schutz und Bevormundung“ zum Sachbuch Ein souveränes Geburtsrecht von Michael Rau. Song: Raum für beides. Sicherheit, Freiheit, Selbstbestimmung und Verantwortung.</video:description>
+      <video:content_loc>https://souveraenes-geburtsrecht.de/reels/kapitel-20-raum-fuer-beides.mp4</video:content_loc>
+      <video:duration>65</video:duration>
+      <video:publication_date>2026-12-24</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://souveraenes-geburtsrecht.de/kapitel/21.html</loc>
