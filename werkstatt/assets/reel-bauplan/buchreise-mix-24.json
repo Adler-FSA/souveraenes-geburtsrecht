@@ -1,0 +1,568 @@
+{
+  "title": "Die musikalische Buchreise",
+  "approval": {
+    "date": "2026-12-18",
+    "scope": "Transition style approved 18 Dec 2026; 17-track mix approved on 20 Dec 2026; 19-, 20- and 21-track versions published 21 and 22 Dec 2026. Author authorized integration of unchanged Reel 20 on 24 Dec 2026. Previous nineteen transition timings retained. Two new transitions individually timed for listening review. Author authorized unchanged Reel 21 for integration on 26 Dec 2026. All twenty previous chapter-to-chapter and opening transitions retained; two newly timed transitions for listening review. Author authorized unchanged Reel 22 for integration on 26 Dec 2026. All twenty-one previous chapter-to-chapter and opening transitions retained; two newly timed transitions for listening review.",
+    "target_tracks": 30,
+    "current_tracks": 24,
+    "chapter_tracks": 22,
+    "remaining_chapters": 6,
+    "landingpage": "unchanged; publish highlight only after all 30 available and final approval",
+    "mix_review_status": "awaiting_author_listening_review"
+  },
+  "render": {
+    "width": 720,
+    "height": 1280,
+    "fps": 24,
+    "video_codec": "libx264",
+    "preset": "veryfast",
+    "crf": 27,
+    "pix_fmt": "yuv420p",
+    "profile": "high",
+    "level": "4.0",
+    "audio_codec": "aac",
+    "audio_bitrate": "160k",
+    "sample_rate": 48000,
+    "channels": 2,
+    "target_lufs": -15.3,
+    "peak_limiter": 0.89,
+    "visual_transition": "fade",
+    "audio_transition": "acrossfade",
+    "curve_out": "qsin",
+    "curve_in": "qsin",
+    "timing": "durations frame-aligned; clone final video frame and pad audio silence where required; overlap only the selected ending/start passages, no cuts to the original files",
+    "video_prefix_reused_from": "buchreise-mix-23",
+    "video_prefix_frames": 32376,
+    "video_prefix_seconds": 1349.0,
+    "video_assembly": "Existing encoded video prefix copied without re-encoding at keyframe on Reel 21 closing card; tail rendered from original Reel 21, Reel 22 and closing trailer; concatenated video; continuous audio mixed from all 24 originals using existing gains and transition settings."
+  },
+  "tracks": [
+    {
+      "title": "Buchtrailer · Freiheit beginnt mit dir.",
+      "path": "reels/freiheit-beginnt-mit-dir.mp4",
+      "duration_seconds": 42.583333333333336,
+      "start_seconds": 0,
+      "measured_lufs": -16.13,
+      "gain_db": 0.83,
+      "sha256": "4db5503f7f48864d7946a6775e087bca41e295fa2371f1bc5f55533147b94dc5"
+    },
+    {
+      "title": "01 · Das Recht, Mensch zu sein",
+      "path": "reels/kapitel-01-das-recht-mensch-zu-sein.mp4",
+      "duration_seconds": 57.708333333333336,
+      "start_seconds": 41.833333333333336,
+      "measured_lufs": -15.35,
+      "gain_db": 0.05,
+      "sha256": "6c18d4eccfe87898c77572b510a8a87ea9f9f7a96c76533f6b1cfecfeaa3939c"
+    },
+    {
+      "title": "02 · Frei geboren – doch was bedeutet Freiheit?",
+      "path": "reels/kapitel-02-frei-geboren.mp4",
+      "duration_seconds": 60.083333333333336,
+      "start_seconds": 97.04166666666667,
+      "measured_lufs": -15.52,
+      "gain_db": 0.22,
+      "sha256": "4375ba0beb307bc1c9b9d7f3fc85a09555e798e476898c49f945064b2d6376b0"
+    },
+    {
+      "title": "03 · Das Naturrecht",
+      "path": "reels/kapitel-03-das-naturrecht.mp4",
+      "duration_seconds": 62.458333333333336,
+      "start_seconds": 154.875,
+      "measured_lufs": -14.91,
+      "gain_db": -0.39,
+      "sha256": "3362f5ff280baaf2f0296bf57fcbf830fd1d059d156a28019aefeb7f9dd79ad7"
+    },
+    {
+      "title": "04 · Menschenrechte – Das Versprechen an die Menschheit",
+      "path": "reels/kapitel-04-menschenrechte.mp4",
+      "duration_seconds": 60.083333333333336,
+      "start_seconds": 215.83333333333334,
+      "measured_lufs": -15.23,
+      "gain_db": -0.07,
+      "sha256": "f3405ed37870028b6740b1cd3a361690fa9d369eed33e576c34b13e8cc13b9dc"
+    },
+    {
+      "title": "05 · Die Zukunft beginnt mit uns",
+      "path": "reels/kapitel-05-die-zukunft-beginnt-mit-uns.mp4",
+      "duration_seconds": 52.541666666666664,
+      "start_seconds": 275.4166666666667,
+      "measured_lufs": -15.37,
+      "gain_db": 0.07,
+      "sha256": "d717f8b7dcc1bb18f5a268a8e8c0b9e4ab2a1ed4b479e5426584ea54e8ba2034"
+    },
+    {
+      "title": "06 · Verantwortung beginnt bei uns",
+      "path": "reels/kapitel-06-verantwortung-beginnt-bei-uns.mp4",
+      "duration_seconds": 68.75,
+      "start_seconds": 326.45833333333337,
+      "measured_lufs": -14.65,
+      "gain_db": -0.65,
+      "sha256": "864e6808e129e58865bd00706c1ef38e32e8126df46b21dab7ee3ab56ca407ee"
+    },
+    {
+      "title": "07 · Auch du schreibst Geschichte",
+      "path": "reels/kapitel-07-auch-du-schreibst-geschichte.mp4",
+      "duration_seconds": 63.25,
+      "start_seconds": 392.70833333333337,
+      "measured_lufs": -14.46,
+      "gain_db": -0.84,
+      "sha256": "c00abd809810c9a31b8fb9fa86ad440dbf6c5bdf612ac86a71de997561353614"
+    },
+    {
+      "title": "08 · Deine Geschichte beginnt",
+      "path": "reels/kapitel-08-deine-geschichte-beginnt.mp4",
+      "duration_seconds": 66.54166666666667,
+      "start_seconds": 454.45833333333337,
+      "measured_lufs": -14.55,
+      "gain_db": -0.75,
+      "sha256": "b80c2bb534a25cdc6b6a21912191b61ee1ecf6706b90dce07e61ad01db1cad7d"
+    },
+    {
+      "title": "09 · Mehr als mein Name",
+      "path": "reels/kapitel-09-mehr-als-mein-name.mp4",
+      "duration_seconds": 67.25,
+      "start_seconds": 519.5,
+      "measured_lufs": -14.71,
+      "gain_db": -0.59,
+      "sha256": "14eca6f249ba810fde291f52e091d600ec82a424377111e13621598c7d9a5dc8"
+    },
+    {
+      "title": "10 · Viele Wege, eine Zukunft",
+      "path": "reels/kapitel-10-viele-wege-eine-zukunft.mp4",
+      "duration_seconds": 76.83333333333333,
+      "start_seconds": 585.5,
+      "measured_lufs": -15.32,
+      "gain_db": 0.02,
+      "sha256": "1e02b2320b275b3c47feb0ab9fd80c6293fa0e8b5ca1d2714307ff8f8f9772c8"
+    },
+    {
+      "title": "11 · Mit Wissen als Kompass",
+      "path": "reels/kapitel-11-mit-wissen-als-kompass.mp4",
+      "duration_seconds": 49.625,
+      "start_seconds": 660.8333333333334,
+      "measured_lufs": -15.39,
+      "gain_db": 0.09,
+      "sha256": "ac8d49334a916d92c900c010a894019eb1586975a4d8160143ffcd3ed1137500"
+    },
+    {
+      "title": "12 · Der wahre Wert",
+      "path": "reels/kapitel-12-der-wahre-wert.mp4",
+      "duration_seconds": 53,
+      "start_seconds": 709.4583333333334,
+      "measured_lufs": -14.97,
+      "gain_db": -0.33,
+      "sha256": "6212c4b6f49ba5cb9839e655676c08b31756eb85975ffbff4db615e0d863169c"
+    },
+    {
+      "title": "13 · Ein Stück gelebtes Leben",
+      "path": "reels/kapitel-13-ein-stueck-gelebtes-leben.mp4",
+      "duration_seconds": 59.916666666666664,
+      "start_seconds": 761.7083333333334,
+      "measured_lufs": -14.72,
+      "gain_db": -0.58,
+      "sha256": "6539f6b9a0e2eed4347ebe63b6b565fd5dff6b8c72f01f74cec8bb1fe3a247b7"
+    },
+    {
+      "title": "14 · Das Leben wartet nicht",
+      "path": "reels/kapitel-14-das-leben-wartet-nicht.mp4",
+      "duration_seconds": 52.416666666666664,
+      "start_seconds": 821.4583333333334,
+      "measured_lufs": -14.77,
+      "gain_db": -0.53,
+      "sha256": "50988346b7e291960d686a2a6f7ba20b197a609dd7a09d1895a1b9db3e0231bc"
+    },
+    {
+      "title": "15 · Würde hat keinen Preis",
+      "path": "reels/kapitel-15-wuerde-hat-keinen-preis.mp4",
+      "duration_seconds": 67.41666666666667,
+      "start_seconds": 871.875,
+      "measured_lufs": -14.74,
+      "gain_db": -0.56,
+      "sha256": "f54a163d9fc3bbca318806a363ac2586a07328368192d2a76884e792e3aebdb6"
+    },
+    {
+      "title": "16 · Verstehen statt vermuten",
+      "path": "reels/kapitel-16-verstehen-statt-vermuten.mp4",
+      "duration_seconds": 80.0,
+      "start_seconds": 937.2916666666666,
+      "measured_lufs": -15.27,
+      "gain_db": -0.03,
+      "sha256": "65120f66278fd8fe28169fa019b26688339a8e5d5989295ea9d5f43ef4b8d2ae"
+    },
+    {
+      "title": "17 · Der Schlüssel ist Wissen",
+      "path": "reels/kapitel-17-der-schluessel-ist-wissen.mp4",
+      "duration_seconds": 75.04166666666667,
+      "start_seconds": 1015.2916666666666,
+      "measured_lufs": -15.5,
+      "gain_db": 0.2,
+      "sha256": "0044aae58764accc5674597bcc9c6bdc523ec842d68ba2a0041da9f6896aed49"
+    },
+    {
+      "title": "18 · Fortschritt und Freiheit",
+      "path": "reels/kapitel-18-fortschritt-und-freiheit.mp4",
+      "duration_seconds": 73.25,
+      "start_seconds": 1087.8333333333333,
+      "measured_lufs": -14.7,
+      "gain_db": -0.6,
+      "sha256": "34e83a1b191c287d24242fe19fe920b04d58caffdbe3517b725caf63c16bfa14"
+    },
+    {
+      "title": "19 · Meine Würde bleibt",
+      "path": "reels/kapitel-19-meine-wuerde-bleibt.mp4",
+      "duration_seconds": 79.29166666666667,
+      "start_seconds": 1158.5833333333333,
+      "measured_lufs": -14.8,
+      "gain_db": -0.5,
+      "sha256": "d53f0b8f601d17a759f89ba19acb9ce2cdac188954b66ad4af5d7d5408471417"
+    },
+    {
+      "title": "20 · Raum für beides",
+      "path": "reels/kapitel-20-raum-fuer-beides.mp4",
+      "duration_seconds": 64.83333333333333,
+      "start_seconds": 1234.875,
+      "measured_lufs": -14.6,
+      "gain_db": -0.7,
+      "sha256": "44d17fc55ced8772261d3c7ea57fbf24d03cb962d8faa1fe4317354147155067"
+    },
+    {
+      "title": "21 · Was morgen in uns weiterlebt",
+      "path": "reels/kapitel-21-was-morgen-in-uns-weiterlebt.mp4",
+      "duration_seconds": 57.625,
+      "start_seconds": 1296.7083333333333,
+      "measured_lufs": -15.4,
+      "gain_db": 0.1,
+      "sha256": "33833e4cc409956794795607f46b9978d2bd489b45b3cefc76acbf91c02fb44a"
+    },
+    {
+      "title": "22 · Pflichten und Freiheit",
+      "path": "reels/kapitel-22-pflichten-und-freiheit.mp4",
+      "duration_seconds": 63.25,
+      "start_seconds": 1351.8333333333333,
+      "measured_lufs": -14.8,
+      "gain_db": -0.5,
+      "sha256": "7692ebba447a3498f4ae2530c243fdc3d2c27f2cc85a0c380a3df5c2a35aad3f"
+    },
+    {
+      "title": "Buchtrailer · Souveränität beginnt mit Wissen.",
+      "path": "reels/souveraenitaet-beginnt-mit-wissen.mp4",
+      "duration_seconds": 72,
+      "start_seconds": 1411.5833333333333,
+      "measured_lufs": -16.09,
+      "gain_db": 0.79,
+      "sha256": "dbd18cd43fea893c3792bcc85331ac45926694f228782ca728f7cbca8c9ec4e5"
+    }
+  ],
+  "transitions": [
+    {
+      "from_track": "Buchtrailer · Freiheit beginnt mit dir.",
+      "to_track": "01 · Das Recht, Mensch zu sein",
+      "duration_seconds": 0.75,
+      "mix_start_seconds": 41.833333333333336,
+      "approval": "new_trailer_transition"
+    },
+    {
+      "from_track": "01 · Das Recht, Mensch zu sein",
+      "to_track": "02 · Frei geboren – doch was bedeutet Freiheit?",
+      "duration_seconds": 2.5,
+      "mix_start_seconds": 97.04166666666667,
+      "approval": "approved_in_7_chapter_test"
+    },
+    {
+      "from_track": "02 · Frei geboren – doch was bedeutet Freiheit?",
+      "to_track": "03 · Das Naturrecht",
+      "duration_seconds": 2.25,
+      "mix_start_seconds": 154.875,
+      "approval": "approved_in_7_chapter_test"
+    },
+    {
+      "from_track": "03 · Das Naturrecht",
+      "to_track": "04 · Menschenrechte – Das Versprechen an die Menschheit",
+      "duration_seconds": 1.5,
+      "mix_start_seconds": 215.83333333333334,
+      "approval": "approved_in_7_chapter_test"
+    },
+    {
+      "from_track": "04 · Menschenrechte – Das Versprechen an die Menschheit",
+      "to_track": "05 · Die Zukunft beginnt mit uns",
+      "duration_seconds": 0.5,
+      "mix_start_seconds": 275.4166666666667,
+      "approval": "approved_in_7_chapter_test"
+    },
+    {
+      "from_track": "05 · Die Zukunft beginnt mit uns",
+      "to_track": "06 · Verantwortung beginnt bei uns",
+      "duration_seconds": 1.5,
+      "mix_start_seconds": 326.45833333333337,
+      "approval": "approved_in_7_chapter_test"
+    },
+    {
+      "from_track": "06 · Verantwortung beginnt bei uns",
+      "to_track": "07 · Auch du schreibst Geschichte",
+      "duration_seconds": 2.5,
+      "mix_start_seconds": 392.70833333333337,
+      "approval": "approved_in_7_chapter_test"
+    },
+    {
+      "from_track": "07 · Auch du schreibst Geschichte",
+      "to_track": "08 · Deine Geschichte beginnt",
+      "duration_seconds": 1.5,
+      "mix_start_seconds": 454.45833333333337,
+      "approval": "approved_by_author_2026-12-18",
+      "timing_basis": "Reel 07 last lyric cue ends at 61.728 s; fade starts at 61.750 s. Reel 08 vocals start at 8.509 s. Decaying instrumental tail and instrumental intro."
+    },
+    {
+      "from_track": "08 · Deine Geschichte beginnt",
+      "to_track": "09 · Mehr als mein Name",
+      "duration_seconds": 1.5,
+      "mix_start_seconds": 519.5,
+      "approval": "approved_by_author_2026-12-18",
+      "timing_basis": "Reel 08 last lyric cue ends at 63.079 s; fade starts at 65.042 s. Reel 09 vocals start at 8.966 s. Decaying outro and instrumental intro."
+    },
+    {
+      "from_track": "09 · Mehr als mein Name",
+      "to_track": "10 · Viele Wege, eine Zukunft",
+      "duration_seconds": 1.25,
+      "mix_start_seconds": 585.5,
+      "approval": "approved_by_author_2026-12-20",
+      "timing_basis": "Fade begins at 66.000 s, in the quiet final decay of Reel 09 (last 1.25 s approximately -28 to -34 dB RMS in 0.25 s windows). Reel 10 begins quietly and first vocals are at 10.192 s."
+    },
+    {
+      "from_track": "10 · Viele Wege, eine Zukunft",
+      "to_track": "11 · Mit Wissen als Kompass",
+      "duration_seconds": 1.5,
+      "mix_start_seconds": 660.8333333333334,
+      "approval": "approved_by_author_2026-12-20",
+      "timing_basis": "Reel 10 final 1.5 s quiet decay (approximately -20 to -53 dB RMS). Reel 11 instrumental opening; first vocal cue at 3.059 s."
+    },
+    {
+      "from_track": "11 · Mit Wissen als Kompass",
+      "to_track": "12 · Der wahre Wert",
+      "duration_seconds": 1,
+      "mix_start_seconds": 709.4583333333334,
+      "approval": "approved_by_author_2026-12-20",
+      "timing_basis": "Reel 11 final 1.0 s quiet decay (approximately -26 to -46 dB RMS). Reel 12 first second is instrumental and approximately -26 to -30 dB RMS; first vocal cue at 1.605 s."
+    },
+    {
+      "from_track": "12 · Der wahre Wert",
+      "to_track": "13 · Ein Stück gelebtes Leben",
+      "duration_seconds": 0.75,
+      "mix_start_seconds": 761.7083333333334,
+      "approval": "approved_by_author_2026-12-20",
+      "timing_basis": "Reel 12 final 0.75 s decays from approximately -22 to -33 dB RMS. Reel 13 first 0.75 s is quiet instrumental (approximately -29 dB RMS), before first vocal cue at 0.921 s."
+    },
+    {
+      "from_track": "13 · Ein Stück gelebtes Leben",
+      "to_track": "14 · Das Leben wartet nicht",
+      "duration_seconds": 0.16666666666666666,
+      "mix_start_seconds": 821.4583333333334,
+      "approval": "approved_by_author_2026-12-20",
+      "timing_basis": "Reel 14 begins singing at 0.184 s. A four-frame (0.167 s) overlap with the quiet last fraction of Reel 13 ends before the first sung cue, preserving the opening words."
+    },
+    {
+      "from_track": "14 · Das Leben wartet nicht",
+      "to_track": "15 · Würde hat keinen Preis",
+      "duration_seconds": 2,
+      "mix_start_seconds": 871.875,
+      "approval": "approved_by_author_2026-12-20",
+      "timing_basis": "Reel 14 final 2.0 s decays from approximately -29 to -44 dB RMS. Reel 15 has 9.372 s of instrumental opening before its first lyric cue. A two-second crossover uses that instrumental introduction."
+    },
+    {
+      "from_track": "15 · Würde hat keinen Preis",
+      "to_track": "16 · Verstehen statt vermuten",
+      "duration_seconds": 2.0,
+      "mix_start_seconds": 937.2916666666666,
+      "approval": "new_transition_for_listening_review",
+      "timing_basis": "Reel 15 final 2.0 s decays from approximately -20 to -32 dB RMS. Reel 16 has 13.478 s of instrumental opening before its first lyric cue. A two-second crossover uses that instrumental introduction."
+    },
+    {
+      "from_track": "16 · Verstehen statt vermuten",
+      "to_track": "17 · Der Schlüssel ist Wissen",
+      "duration_seconds": 2.0,
+      "mix_start_seconds": 1015.2916666666666,
+      "approval": "new_transition_for_listening_review",
+      "timing_basis": "Reel 16 final 2.0 s decays from approximately -20 to -34 dB RMS. Reel 17 has 11.537 s of instrumental opening before its first lyric cue. A two-second crossover uses that instrumental introduction."
+    },
+    {
+      "from_track": "17 · Der Schlüssel ist Wissen",
+      "to_track": "18 · Fortschritt und Freiheit",
+      "duration_seconds": 2.5,
+      "mix_start_seconds": 1087.8333333333333,
+      "approval": "new_transition_for_listening_review",
+      "timing_basis": "Reel 17 final 2.5 s begins at about -20 dB RMS and decays to -37 dB RMS. Reel 18 begins around -24 dB RMS and contains 9.675 s of instrumental opening before the first lyric cue. A 2.5-second overlap avoids vocal overlap and a sudden silence."
+    },
+    {
+      "from_track": "18 · Fortschritt und Freiheit",
+      "to_track": "19 · Meine Würde bleibt",
+      "duration_seconds": 2.5,
+      "mix_start_seconds": 1158.5833333333333,
+      "approval": "new_transition_for_listening_review",
+      "timing_basis": "Reel 18 final 2.5 seconds decay from around -24 to -41 dB RMS. Reel 19 starts at roughly -14 dB RMS with an instrumental opening before the first lyric cue at 11.445 s. A 2.5-second overlap avoids vocal overlap and a sudden silence."
+    },
+    {
+      "from_track": "19 · Meine Würde bleibt",
+      "to_track": "20 · Raum für beides",
+      "duration_seconds": 3.0,
+      "mix_start_seconds": 1234.875,
+      "approval": "new_transition_for_listening_review",
+      "timing_basis": "Reel 19 final 3.0 seconds decay from around -20 to -40 dB RMS. Reel 20 starts around -27 dB RMS and rises to -16 dB RMS within 1.5 s; first lyric cue at 6.074 s. A three-second overlap avoids vocal overlap and a sudden silence."
+    },
+    {
+      "from_track": "20 · Raum für beides",
+      "to_track": "21 · Was morgen in uns weiterlebt",
+      "duration_seconds": 3,
+      "mix_start_seconds": 1296.7083333333333,
+      "approval": "new_transition_for_listening_review",
+      "timing_basis": "Reel 20 final 3.0 s decays from around -17 to -50 dB RMS. Reel 21 starts around -27 dB RMS, rising to -18 dB after about 2 s; first lyric cue at 8.190 s. A three-second overlap permits a smooth instrumental handover."
+    },
+    {
+      "from_track": "21 · Was morgen in uns weiterlebt",
+      "to_track": "22 · Pflichten und Freiheit",
+      "duration_seconds": 2.5,
+      "mix_start_seconds": 1351.8333333333333,
+      "approval": "new_transition_for_listening_review",
+      "timing_basis": "Reel 21 final 2.5 s decays from around -15 to -39 dB RMS. Reel 22 starts around -20 dB RMS, rising to -16 dB within the first second; first lyric cue at 8.859 s. A 2.5-second overlap permits a smooth instrumental handover without masking the opening."
+    },
+    {
+      "from_track": "22 · Pflichten und Freiheit",
+      "to_track": "Buchtrailer · Souveränität beginnt mit Wissen.",
+      "duration_seconds": 3.5,
+      "mix_start_seconds": 1411.5833333333333,
+      "approval": "new_transition_for_listening_review",
+      "timing_basis": "Last sung cue of Reel 22 ends at 51.399 s; 11.801 s instrumental outro. The final 3.5 s decay from approximately -23 to -41 dB RMS, while the closing trailer opens at -35 dB RMS and rises after the first second. A 3.5-second overlap avoids vocal overlap."
+    }
+  ],
+  "total_duration_seconds": 1483.5833333333333,
+  "delivery": {
+    "master_name": "buchreise-01-22-mit-trailern.mp4",
+    "master_bytes": 91331448,
+    "master_sha256": "151593f8ceb4dfb8d206a2ce0cbc25287582c1fa4ad5285ff5a23bf97ce44261",
+    "parts": [
+      {
+        "path": "reels/buchreise-mix-24/buchreise-24.part-00",
+        "bytes": 6000000,
+        "sha256": "4fe45bebe41feb4cb88fcb772719f2fd32f312107b3146b91343709b6b0f6a76"
+      },
+      {
+        "path": "reels/buchreise-mix-24/buchreise-24.part-01",
+        "bytes": 6000000,
+        "sha256": "97234481f3327a0b7f1e13890b0b9809675b6645cbb03c8d0160d511b79e00f3"
+      },
+      {
+        "path": "reels/buchreise-mix-24/buchreise-24.part-02",
+        "bytes": 6000000,
+        "sha256": "134ae2164e4581952f81f2373eb1f0102304e302f5d553f613511666c612f6ef"
+      },
+      {
+        "path": "reels/buchreise-mix-24/buchreise-24.part-03",
+        "bytes": 6000000,
+        "sha256": "fe3742ac09d6450700dfc8cee478312761ad60fe2d71a2bc7cd7958c0d88b0b0"
+      },
+      {
+        "path": "reels/buchreise-mix-24/buchreise-24.part-04",
+        "bytes": 6000000,
+        "sha256": "fb5518b8f575b531bfa0500a9703bea43349850576fd39e57b6a46b9702326bf"
+      },
+      {
+        "path": "reels/buchreise-mix-24/buchreise-24.part-05",
+        "bytes": 6000000,
+        "sha256": "1aa245b42ba06c200d2ec835ed383b427cdcf574398338cef3e39ebe7bcb012e"
+      },
+      {
+        "path": "reels/buchreise-mix-24/buchreise-24.part-06",
+        "bytes": 6000000,
+        "sha256": "610d18c3e08769e771e2fd5c1c5e0ecad4a5e0075c0f0d01dc6371a86a975574"
+      },
+      {
+        "path": "reels/buchreise-mix-24/buchreise-24.part-07",
+        "bytes": 6000000,
+        "sha256": "da70f5d4efff8b5c3d54512dcf7b7ec54c856ba253ce54a4869c2f5dbb4e62b6"
+      },
+      {
+        "path": "reels/buchreise-mix-24/buchreise-24.part-08",
+        "bytes": 6000000,
+        "sha256": "d5fb0d14718bc59e760218e9340d72007bd1c8e408a9aa69940fb8bdca517965"
+      },
+      {
+        "path": "reels/buchreise-mix-24/buchreise-24.part-09",
+        "bytes": 6000000,
+        "sha256": "b2ca83b81d914ccb1e2924b1947ef8187895181edeb0ae4c820a9c42ba928c39"
+      },
+      {
+        "path": "reels/buchreise-mix-24/buchreise-24.part-10",
+        "bytes": 6000000,
+        "sha256": "1484225a1fe2eeac0e1f6bd69b66fc9e4f2795339e811f81425cd2126afec29b"
+      },
+      {
+        "path": "reels/buchreise-mix-24/buchreise-24.part-11",
+        "bytes": 6000000,
+        "sha256": "b5b478689310718e3c72088e4b7ba2c67fa3cff5db3649a1cc4f8c7fb25df1c9"
+      },
+      {
+        "path": "reels/buchreise-mix-24/buchreise-24.part-12",
+        "bytes": 6000000,
+        "sha256": "8b53209317669ebeb2189f0c540e385f147276a94341dec8a29d6e8dd52e26f1"
+      },
+      {
+        "path": "reels/buchreise-mix-24/buchreise-24.part-13",
+        "bytes": 6000000,
+        "sha256": "8e655f7b5f258e40505134f5f1dda6553e199b2f5288d9b9b6291e22d82bd639"
+      },
+      {
+        "path": "reels/buchreise-mix-24/buchreise-24.part-14",
+        "bytes": 6000000,
+        "sha256": "2f1b7a22a1c82d8d3aa26ab321a4a188385e3bfcf3f99298e33fb116199310d6"
+      },
+      {
+        "path": "reels/buchreise-mix-24/buchreise-24.part-15",
+        "bytes": 1331448,
+        "sha256": "ae8a2a6d22446c6e06909525eeac65b5bfe69ec3788738e2d3f8d5b59fc1d712"
+      }
+    ]
+  },
+  "previous_mix_approval": {
+    "path": "werkstatt/assets/reel-bauplan/buchreise-mix-17.json",
+    "tracks": 17,
+    "status": "approved_by_author",
+    "date": "2026-12-20",
+    "master_sha256": "40152e9745083fff03f448cf4fd3ad1ca7c09d44f6441d1a555839ccbe8cf0d3"
+  },
+  "quality_checks": {
+    "prior_audio_comparison_seconds": 1350.3333333333333,
+    "prior_audio_correlation": 1.0,
+    "prior_video_packets_identical": 32376,
+    "prior_video_samples_identical_before_cut": true,
+    "video_full_decode": true,
+    "chapter_markers_verified": 24,
+    "video_frames": 35606,
+    "review_status": "awaiting_author_listening_review"
+  },
+  "music_production_rules": {
+    "author_instruction_date": "2026-12-21",
+    "from_chapter": "22",
+    "vocal_assignment": "Männliche Bariton-Solostimme ohne Chor (Vorgabe)",
+    "requested_instrumentation": "E-Piano, Klarinette und dezente Percussion",
+    "requested_intro_seconds": "Ab Reel 18: 4–7 Sekunden instrumental; keine 13–15 Sekunden. Freigegebene Reels 16 und 17 ungekürzt erhalten.",
+    "requested_outro": "kurzer instrumentaler Ausklang",
+    "actual_intro_seconds_from_embedded_cues": 8.859,
+    "last_sung_cue_end_seconds": 51.399,
+    "actual_outro_seconds_from_embedded_cues": 11.801,
+    "series_variation": "Stimmen, Instrumentierung, Tempo und musikalische Arrangements bewusst je Kapitel variieren. Solo Frau/Mann, Duett, Kinderchor, Erwachsenenchor und Kombinationen. Keine einseitige Wiederholung. Bei künftigen Songs Intro/Outro für individuell abgestimmte Übergänge vorsehen.",
+    "target_duration_seconds": 60,
+    "song_preservation": "Vollständige freigegebene Suno-Datei ungeändert in der Laufzeit übernehmen; nicht auf sechzig Sekunden kürzen.",
+    "future_intro_target_seconds": {
+      "min": 4,
+      "max": 7,
+      "effective_from_chapter": "18"
+    },
+    "intro_deviation": "Intro 8,859 s oberhalb des 4–7 s-Ziels; am 26.12.2026 ungekürzt freigegeben."
+  },
+  "previous_mix_review": {
+    "path": "werkstatt/assets/reel-bauplan/buchreise-mix-23.json",
+    "tracks": 23,
+    "status": "awaiting_author_listening_review",
+    "master_sha256": "864d6968a67255d12d5199213abd0a725d5c68220641ddf5524ce0c7888b9e5d",
+    "note": "Prior mix published and retained; no separately confirmed listening test recorded."
+  }
+}
