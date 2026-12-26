@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "chapter": "21",
+  "chapter_title": "Die Freiheit zukünftiger Generationen",
+  "song_title": "Was morgen in uns weiterlebt",
+  "source_audio": "Was morgen in uns weiterlebt.m4a",
+  "audio_sha256": "494ca0664e5ed00c591836a5116cf80d2497ec83f311b2a0bd16da8c0aa50ee1",
+  "audio_duration_seconds": 57.6,
+  "source_timestamps": "Embedded mov_text track: exact 10 lyric cue starts rounded to nearest 25fps video frame; final sung cue ends at 52.297 s; complete source audio retained through 57.600 s.",
+  "fps": 25,
+  "width": 1080,
+  "height": 1920,
+  "reference": "Freigegebener Reel-Bauplan der Kampagnen-Werkstatt, unveränderte Szenen- und Abschlussvorlage sowie Render-Rezept; Originalmotive aus der Werkstatt; 10 gesungene Textzeilen nach eingebetteten Zeitmarken.",
+  "song_authorization_date": "2026-12-26",
+  "approval_status": "Vom Autor am 26.12.2026 zum Einbau freigegeben.",
+  "music_production_rules": {
+    "author_instruction_date": "2026-12-21",
+    "vocal_assignment": "Kinderchor ohne Erwachsenenstimmen (Vorgabe)",
+    "requested_instrumentation": "Marimba, sanfte Synthesizer, warme Streicher",
+    "actual_intro_seconds_from_embedded_cues": 8.19,
+    "last_sung_cue_end_seconds": 52.297,
+    "actual_outro_seconds_from_embedded_cues": 5.303,
+    "target_duration_seconds": 60,
+    "future_intro_target_seconds": {
+      "min": 4,
+      "max": 7,
+      "effective_from_chapter": "18"
+    },
+    "intro_deviation": "Die erste eingebettete Gesangszeitmarke bei 8,190 s liegt oberhalb der Zielvorgabe von 4–7 s. Freigegebenen Song vollständig übernehmen.",
+    "song_preservation": "Vollständige zur Produktion übergebene Suno-Datei ungeändert in der Laufzeit übernehmen; nicht kürzen oder verlängern."
+  },
+  "scenes": [
+    {
+      "start": 0,
+      "motif": "21",
+      "lines": [],
+      "reason": "Instrumentaler Einstieg mit Original-Kapitelmotiv 21."
+    },
+    {
+      "start": 8.19,
+      "motif": "08",
+      "lines": [
+        "Wir wachsen in die Zukunft hinein,"
+      ],
+      "source_lyric": "Wir wachsen in die Zukunft hinein,",
+      "source_cue_end": 13.936,
+      "reason": "Das Neugeborene neben dem offenen Buch verkörpert den Anfang eines Lebens und die noch ungeschriebene Zukunft."
+    },
+    {
+      "start": 13.936,
+      "motif": "21",
+      "lines": [
+        "wie wird das Leben morgen sein?"
+      ],
+      "source_lyric": "wie wird das Leben morgen sein?",
+      "source_cue_end": 18.31,
+      "reason": "Die beiden jungen Menschen blicken auf die Stadt der Zukunft; das Kapitelmotiv stellt genau die Frage nach dem Leben von morgen."
+    },
+    {
+      "start": 18.31,
+      "motif": "25",
+      "lines": [
+        "Maschinen lernen, die Welt verändert sich,"
+      ],
+      "source_lyric": "Maschinen lernen, die Welt verändert sich,",
+      "source_cue_end": 24.06,
+      "reason": "Die vernetzten digitalen Symbole und der Computer stehen für den technischen Wandel."
+    },
+    {
+      "start": 24.06,
+      "motif": "04",
+      "lines": [
+        "doch welchen Platz gibt es für dich und mich?"
+      ],
+      "source_lyric": "doch welchen Platz gibt es für dich und mich?",
+      "source_cue_end": 30.046,
+      "reason": "Menschen unterschiedlicher Generationen unter der Waage zeigen, dass der Mensch und seine Würde im Mittelpunkt stehen sollen."
+    },
+    {
+      "start": 30.046,
+      "motif": "05",
+      "lines": [
+        "Gebt uns Wissen, gebt uns Werte,"
+      ],
+      "source_lyric": "Gebt uns Wissen, gebt uns Werte,",
+      "source_cue_end": 32.815,
+      "reason": "Die Kinder beim Unterricht verkörpern die Weitergabe von Wissen und Werten."
+    },
+    {
+      "start": 32.815,
+      "motif": "23",
+      "lines": [
+        "lehrt uns, diese Welt zu verstehen."
+      ],
+      "source_lyric": "lehrt uns, diese Welt zu verstehen.",
+      "source_cue_end": 35.689,
+      "reason": "Das offene Buch in den Händen des Menschen steht für das eigene Verstehen und die bewusste Auseinandersetzung mit der Welt."
+    },
+    {
+      "start": 35.689,
+      "motif": "19",
+      "lines": [
+        "Lasst uns selbst Entscheidungen treffen,"
+      ],
+      "source_lyric": "Lasst uns selbst Entscheidungen treffen,",
+      "source_cue_end": 38.412,
+      "reason": "Der aufrecht stehende Mensch symbolisiert Selbstbestimmung und eigene Entscheidungen."
+    },
+    {
+      "start": 38.412,
+      "motif": "02",
+      "lines": [
+        "und unsere eigenen Wege gehen."
+      ],
+      "source_lyric": "und unsere eigenen Wege gehen.",
+      "source_cue_end": 42.547,
+      "reason": "Das offene Tor und der Weg in die Landschaft stehen für selbst gewählte Lebenswege."
+    },
+    {
+      "start": 42.547,
+      "motif": "27",
+      "lines": [
+        "Was ihr uns heute mit auf den Weg gebt,"
+      ],
+      "source_lyric": "Was ihr uns heute mit auf den Weg gebt,",
+      "source_cue_end": 48.483,
+      "reason": "Die Menschen verschiedener Generationen im Gespräch verkörpern die Weitergabe von Erfahrungen und Werten."
+    },
+    {
+      "start": 48.483,
+      "motif": "21",
+      "lines": [
+        "ist das, was morgen in uns weiterlebt."
+      ],
+      "source_lyric": "ist das, was morgen in uns weiterlebt.",
+      "source_cue_end": 52.297,
+      "reason": "Die jungen Menschen schauen gemeinsam in die Zukunft: Was ihnen heute mitgegeben wird, lebt morgen in ihnen weiter."
+    },
+    {
+      "start": 52.297,
+      "motif": "29",
+      "lines": [
+        "Die Zukunft beginnt mit dem Bewusstsein,",
+        "das wir heute weitergeben."
+      ],
+      "reason": "Freigegebene einheitliche Abschlussvorlage mit Buchcover und QR-Code; exakter Schlusssatz der Kampagne 21, kein zusätzlicher gesungener Text."
+    }
+  ],
+  "output_duration_seconds": 57.613,
+  "review_video_sha256": "33833e4cc409956794795607f46b9978d2bd489b45b3cefc76acbf91c02fb44a",
+  "video_bytes": 8107233,
+  "quality_checks": {
+    "video_frames": 1440,
+    "all_cue_transitions_verified": true,
+    "audio_full_decode_verified": true,
+    "audio_full_comparison_correlation": 0.997565,
+    "source_lyrics_exact": true,
+    "closing_card_seconds": 5.303,
+    "video_scene_max_mae": 2.07102
+  },
+  "reel_approval_date": "2026-12-26"
+}
